@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.27.0.2 (2026-12-28)
+
+- Clearer example addresses when you add a service or server.
+
 ## 1.27.0.1 (2026-12-28)
 
 - Updates are now downloaded through your browser. ArrDeck no longer installs apps itself or asks permission for it, which is probably why Google Play Protect flagged the app as harmful.
