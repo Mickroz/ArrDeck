@@ -1,14 +1,14 @@
 {
-  "version": "1.27.0.1",
+  "version": "1.27.0.2",
   "date": "2026-12-28",
   "size": 320360,
-  "sha256": "24bbe6903b4da57caa122b31794acb96d75b82110b071326fc86f4a1142ff9e3",
+  "sha256": "df445fa17535380e782ff4a5505979904cefa88d18f22ef45fa4437d638da029",
   "notes": {
     "en": [
-      "Updates are now downloaded through your browser. ArrDeck no longer installs apps itself or asks permission for it, which is probably why Google Play Protect flagged the app as harmful."
+      "Clearer example addresses when you add a service or server."
     ],
     "nl": [
-      "Een update download je nu via je browser. ArrDeck installeert zelf geen apps meer en vraagt daar ook geen toestemming voor, omdat Google Play Protect de app daardoor waarschijnlijk als schadelijk zag."
+      "Duidelijkere voorbeeldadressen bij het toevoegen van een dienst of server."
     ]
   }
 }
