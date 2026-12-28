@@ -1,0 +1,70 @@
+# Creates a release from version.json as soon as a new version reaches main.
+# It can also be started by hand from the Actions tab.
+name: Release
+
+on:
+  push:
+    branches: [main]
+    paths: [version.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Read and check the version
+        id: v
+        run: |
+          set -euo pipefail
+          version=$(jq -er .version version.json)
+          [[ "$version" =~ ^[0-9]+(\.[0-9]+){2,3}$ ]] || { echo "::error::Invalid version: $version"; exit 1; }
+          echo "$(jq -er .sha256 version.json)  app/ArrDeck.apk" | sha256sum --check
+          echo "tag=v$version" >> "$GITHUB_OUTPUT"
+          if gh release view "v$version" --json tagName >/dev/null 2>&1; then
+            echo "Release v$version already exists, nothing to do."
+            echo "new=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "new=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Pack the downloads
+        if: steps.v.outputs.new == 'true'
+        run: |
+          set -euo pipefail
+          mkdir -p out all
+          cp app/ArrDeck.apk version.json out/
+          zip -qr out/server-agent.zip server-agent
+          zip -qr out/notifications.zip notifications
+          cp -r app/ArrDeck.apk server-agent notifications README.md CHANGELOG.md all/
+          (cd all && zip -qr ../out/ArrDeck-complete.zip .)
+          {
+            echo "## What's new"
+            echo
+            jq -r '.notes.en[] | "- " + .' version.json
+            echo
+            echo "## Downloads"
+            echo
+            echo "| File | What it is |"
+            echo "|---|---|"
+            echo "| \`ArrDeck.apk\` | The Android app |"
+            echo "| \`server-agent.zip\` | Optional: processor and memory stats of your servers |"
+            echo "| \`notifications.zip\` | Optional: Pushover messages with links to the app |"
+            echo "| \`ArrDeck-complete.zip\` | Everything above in one file |"
+            echo
+            echo "SHA-256 of \`ArrDeck.apk\`: \`$(jq -r .sha256 version.json)\`"
+          } > notes.md
+
+      - name: Create the release
+        if: steps.v.outputs.new == 'true'
+        run: gh release create "${{ steps.v.outputs.tag }}" out/* --target "$GITHUB_SHA" --title "ArrDeck ${{ steps.v.outputs.tag }}" --notes-file notes.md --latest
