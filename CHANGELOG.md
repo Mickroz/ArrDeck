@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.27.0.1 (2026-12-28)
+
+- Updates are now downloaded through your browser. ArrDeck no longer installs apps itself or asks permission for it, which is probably why Google Play Protect flagged the app as harmful.
+
 ## 1.27.0 (2026-12-28)
 
 - Update from within the app. ArrDeck checks GitHub at most once a day, shows what’s new and only installs when you say so. You can turn this off under Settings > About ArrDeck.

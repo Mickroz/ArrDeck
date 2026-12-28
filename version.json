@@ -1,16 +1,14 @@
 {
-  "version": "1.27.0",
+  "version": "1.27.0.1",
   "date": "2026-12-28",
-  "size": 324456,
-  "sha256": "1850e1a122ab241119edb8e37a97250b3ca8f438520daad4c1d041b3f37bdbec",
+  "size": 320360,
+  "sha256": "24bbe6903b4da57caa122b31794acb96d75b82110b071326fc86f4a1142ff9e3",
   "notes": {
     "en": [
-      "Update from within the app. ArrDeck checks GitHub at most once a day, shows what’s new and only installs when you say so. You can turn this off under Settings > About ArrDeck.",
-      "The server agent and the Pushover script are now in English."
+      "Updates are now downloaded through your browser. ArrDeck no longer installs apps itself or asks permission for it, which is probably why Google Play Protect flagged the app as harmful."
     ],
     "nl": [
-      "Bijwerken vanuit de app. ArrDeck kijkt hooguit één keer per dag op GitHub, laat zien wat er nieuw is en installeert pas als jij dat wilt. Uit te zetten bij Instellingen > Over ArrDeck.",
-      "De server-agent en het Pushover-script zijn nu in het Engels."
+      "Een update download je nu via je browser. ArrDeck installeert zelf geen apps meer en vraagt daar ook geen toestemming voor, omdat Google Play Protect de app daardoor waarschijnlijk als schadelijk zag."
     ]
   }
 }
