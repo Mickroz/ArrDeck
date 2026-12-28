@@ -1,0 +1,8 @@
+{
+  "token": "your-pushover-app-token",
+  "user": "your-pushover-user-key",
+  "title": "{{subject}}",
+  "message": "{{event}}\nBy: {{requestedBy_username}}{{reportedBy_username}}",
+  "url": "arrdeck://seerr?requestId={{request_id}}&issueId={{issue_id}}",
+  "url_title": "Open in ArrDeck"
+}

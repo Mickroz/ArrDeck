@@ -1,0 +1,184 @@
+# Changelog
+
+## 1.27.0 (2026-12-28)
+
+- Update from within the app. ArrDeck checks GitHub at most once a day, shows what’s new and only installs when you say so. You can turn this off under Settings > About ArrDeck.
+- The server agent and the Pushover script are now in English.
+
+## 1.26.0.2 (2026-12-28)
+
+- Fixed: the search field in your library is now always empty when you come back, also if you went to another service or tab in between.
+
+## 1.26.0.1 (2026-12-28)
+
+- Fixed: the search field in your library stayed filled when you came back from searching and adding. The search screen now also starts empty when you open it again.
+
+## 1.26.0 (2026-12-28)
+
+- If you search your Sonarr or Radarr library and the title isn’t there, you can search for it and add it right away.
+- If a title doesn’t match the chosen filter, you now see that too.
+
+## 1.25.0 (2026-12-28)
+
+- ArrDeck is now available in English. The app follows your phone’s language; under Settings > Appearance you can choose Dutch or English yourself.
+- Links to a tab also work with English names, such as arrdeck://sonarr/queue.
+
+## 1.24.0.1 (2026-12-27)
+
+- The dashboard is no longer among the icon shortcuts, leaving room for one more service.
+
+## 1.24.0 (2026-12-27)
+
+- Press and hold the ArrDeck icon to jump straight to a section. You see what’s in your menu, in the same order.
+
+## 1.23.0 (2026-12-27)
+
+- General links that work with any program: arrdeck://torrents, arrdeck://usenet and arrdeck://search. Links with the name of a program keep working.
+
+## 1.22.0 (2026-12-27)
+
+- An explanation of links to ArrDeck under Settings > Links. You see which links exist for your services, and can copy and try them.
+
+## 1.21.0 (2026-12-27)
+
+- Tap a SABnzbd or NZBGet download for all the details. In the history: duration, speed, folder, servers and what happened during repair and unpacking. In the queue: priority, age and all files with their progress.
+
+## 1.20.0 (2026-12-27)
+
+- Filters in the SABnzbd history: All, Failed and Archive. NZBGet has All and Failed.
+- The history shows more than the last 60 downloads, with Show more at the bottom.
+
+## 1.19.0.1 (2026-12-27)
+
+- Fixed: an arrdeck link you share with ArrDeck as text now opens the right screen, instead of the window for adding a download.
+- Links to movies and series also work with a TMDB or TVDB number, such as arrdeck://radarr?tmdbId=603.
+
+## 1.19.0 (2026-12-26)
+
+- Open links from outside in ArrDeck, for example arrdeck://radarr?movieId=3, arrdeck://sonarr?seriesId=1 or arrdeck://seerr?requestId=12. Handy in Pushover or ntfy messages.
+
+## 1.18.0 (2026-12-26)
+
+- The search field in your library is cleared after you open a movie or series you searched for. You can turn this off under Settings > Appearance.
+- You can turn off this news after an update under Settings > About ArrDeck.
+
+## 1.17.0 (2026-12-26)
+
+- Notifications from Sonarr, Radarr and Seerr, even when ArrDeck is closed. You choose what you want to know for each service under Settings > Notifications.
+- Tap a notification and ArrDeck opens the movie, series or request.
+
+## 1.16.0 (2026-12-26)
+
+- Seerr: approve, decline or retry requests, request movies and series yourself, and answer and close reported issues. Overseerr and Jellyseerr work the same way.
+- You can also request a title in Seerr from its info page.
+
+## 1.15.0 (2026-12-26)
+
+- What’s new: all changes per version, at the bottom of Settings.
+- After an update you see once what has changed since the version you had.
+
+## 1.14.1 (2026-12-26)
+
+- Indexers automatically get the logo of their own site. An icon or image you choose yourself stays.
+
+## 1.14.0 (2026-12-26)
+
+- Set up several indexers: Newznab, Prowlarr, NZBHydra2, Jackett and Spotweb. Search uses all of them, or only the source you choose.
+- Your own icon and color per indexer, or your own image.
+- Search results can also be torrents. Those go to your torrent client, started or paused.
+
+## 1.13.0 (2026-12-26)
+
+- Torrents: besides Transmission also qBittorrent, Deluge, uTorrent and rTorrent (directly or through ruTorrent).
+- Options per torrent client: maximum download and upload speed.
+- Add new torrents paused: as a default under Options, and adjustable per torrent.
+- Settings: services are now grouped by type.
+
+## 1.12.0.1 (2026-12-26)
+
+- Fixed: the dashboard still listed movies under Recently downloaded whose file is gone.
+- The calendar now recognizes downloaded movies even when Radarr doesn’t report it there.
+
+## 1.12.0 (2026-12-26)
+
+- NZBGet: queue, history, server page, pausing, speed, priority, categories and adding NZBs. If you also have SABnzbd, you choose per NZB where it goes.
+- The app now works well without NZBHydra2, Transmission or any of the other services: tabs, buttons and texts adapt.
+
+## 1.11.1.1 (2026-12-26)
+
+- Fixed: Recently downloaded no longer shows titles whose file is gone.
+- Fixed: movies sometimes showed a number of episodes, because a movie had been imported more than once. For series an episode now counts once.
+
+## 1.11.1 (2026-12-26)
+
+- Ended series stand out: a red corner on the poster in the library, and a red label in the list and on the series page.
+
+## 1.11.0 (2026-12-25)
+
+- Movie and series page: a Details block with a pencil next to what you can change. Quality profile, tags (new ones too) and folder, for movies also minimum availability, for series also type, new seasons and season folders.
+- When you change the folder, the files can move along.
+- More information visible: status, genres, language, age rating, collection and when the title was added.
+
+## 1.10.0.1 (2026-12-25)
+
+- Fixed: upcoming movies are shown as posters again, with a floating button to sort by date, title or score.
+
+## 1.10.0 (2026-12-25)
+
+- Sonarr and Radarr library: one button switches between posters and a list with details (year, runtime, score, quality, size, release date). The choice is remembered per app.
+- Sort and Filters are now buttons above the library, next to the view button.
+
+## 1.9.0 (2026-12-25)
+
+- Coming up also shows episodes that are already downloaded, with a green check mark (can be turned off).
+- Coming up opens a list with date, time and status; several episodes on one day become one row you can expand, in the calendar too.
+- Calendar: downloaded titles are no longer faded, but have a label.
+
+## 1.8.0 (2026-12-25)
+
+- Coming up: set how many days ahead, and whether the card disappears when nothing is coming. Separate for movies and series.
+
+## 1.7.0 (2026-12-25)
+
+- Recently downloaded opens a list with posters: search by title and sort by title, date or score.
+
+## 1.6.0 (2026-12-25)
+
+- Coming up card: movies from Radarr that are coming out soon and the next episodes from Sonarr, with the number of days.
+
+## 1.5.0 (2026-12-25)
+
+- Watching now advances by itself (can be turned off).
+- Move, show and hide cards on Movies and Series, also through the icon at the top of those tabs.
+- Backup and restore of all settings.
+
+## 1.4.0 (2026-12-25)
+
+- A card with the top 10 being watched on Trakt right now, on the Movies and Series tabs. Swipe to browse, add with one tap.
+- With a Trakt key you also get the Trakt score for series without MDBList.
+
+## 1.3.0 (2026-12-25)
+
+- Customizable side menu: order, show or hide items (the dashboard too).
+- Choose which menu item the app opens with.
+
+## 1.2.0 (2026-12-25)
+
+- Search as you type, movies and series together or separately. If a title is already in Radarr or Sonarr, it is colored and takes you straight to that page.
+- Info page for titles you don’t have yet: story, release dates, language, budget, where to watch, trailer and adding.
+- Scores in a compact bar; tap it for all sources, links and reviews.
+
+## 1.1.0 (2026-12-25)
+
+- Fixed: posters weren’t loading.
+- Side menu with its own tabs and color per service.
+- Sonarr and Radarr: queue, history, server tab, manual import and your own filters.
+- Clearly visible whether a series, season, episode or movie is monitored; tap to switch.
+- Dashboard with the tabs Movies, Series, Calendar and Server; title, icon, color and order can be changed.
+- Discover movies and series and add them directly, with scores from IMDb, TMDB, Rotten Tomatoes, Metacritic, Trakt and WeTrakr.
+- Calendar as a month, a list or both.
+- Choose how IMDb links and web pages open.
+
+## 1.0.0 (2026-12-25)
+
+- First version.
