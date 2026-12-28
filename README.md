@@ -36,7 +36,7 @@ adb install -r ArrDeck.apk
 
 ### Updates
 
-ArrDeck checks this page for a new version at most once a day and shows you what's new. It only installs after you tap Update and confirm in Android. You can turn the check off under Settings > About ArrDeck, or check yourself there.
+ArrDeck checks this page for a new version at most once a day and shows you what's new. Tap Download, then open the file to install it. You can turn the check off under Settings > About ArrDeck, or check yourself there.
 
 ## Downloads
 
