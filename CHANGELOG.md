@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.28.0 (2026-12-29)
+
+- Adding a movie or series uses your last choices. These are now shown below the button: the folder, the profile and what you monitor. Tap Change to adjust them, also for the next time.
+- The plus button on a card first asks where the title should go if you have more than one root folder.
+- There is a link to ArrDeck on GitHub at the bottom of the settings.
+
 ## 1.27.0.2 (2026-12-28)
 
 - Clearer example addresses when you add a service or server.
