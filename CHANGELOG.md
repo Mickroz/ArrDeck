@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.29.0 (2026-12-29)
+
+- Get a notification when there is a new version of ArrDeck. Turn it on in Settings > Notifications. Tap the notification to see what is new.
+- You can now also check for news from Sonarr, Radarr and Seerr every 2, 4, 6 or 12 hours, which saves battery.
+
 ## 1.28.0 (2026-12-29)
 
 - Adding a movie or series uses your last choices. These are now shown below the button: the folder, the profile and what you monitor. Tap Change to adjust them, also for the next time.
