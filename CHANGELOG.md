@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.31.0 (2026-12-29)
+
+- ArrDeck checks for updates when you open it, at most every 6 hours. You can always check yourself.
+- The window about a new version now appears only once per version. After that, a dot on the menu shows the way.
+- Turning on the notification for new versions no longer starts a check. In the background, ArrDeck only checks if nothing has been checked for a day.
+
 ## 1.30.0 (2026-12-29)
 
 - Share the IMDb link of a movie or series through your other apps, with the share button next to View on IMDb.
