@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.28.0 (2026-12-29)
+
+- When you add a movie or series, the folder and profile it will use are now shown below the button. Tap it to change them.
+- When you add from a card with the plus button, the message now also names the folder.
+- There is a link to ArrDeck on GitHub at the bottom of the settings.
+
 ## 1.27.0.2 (2026-12-28)
 
 - Clearer example addresses when you add a service or server.

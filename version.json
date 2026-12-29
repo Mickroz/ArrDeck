@@ -1,14 +1,18 @@
 {
-  "version": "1.27.0.2",
-  "date": "2026-12-28",
-  "size": 320360,
-  "sha256": "df445fa17535380e782ff4a5505979904cefa88d18f22ef45fa4437d638da029",
+  "version": "1.28.0",
+  "date": "2026-12-29",
+  "size": 324533,
+  "sha256": "8452cfd8ffee29e4a01311b4d5318ee4f4773076f0a30f8c16847c2089e5e4bf",
   "notes": {
     "en": [
-      "Clearer example addresses when you add a service or server."
+      "When you add a movie or series, the folder and profile it will use are now shown below the button. Tap it to change them.",
+      "When you add from a card with the plus button, the message now also names the folder.",
+      "There is a link to ArrDeck on GitHub at the bottom of the settings."
     ],
     "nl": [
-      "Duidelijkere voorbeeldadressen bij het toevoegen van een dienst of server."
+      "Bij het toevoegen van een film of serie staat nu onder de knop in welke map en met welk profiel hij komt. Tik erop om dat te wijzigen.",
+      "Voeg je toe met de plusknop op een kaart, dan zegt de melding ook in welke map hij staat.",
+      "Onderaan de instellingen staat een link naar ArrDeck op GitHub."
     ]
   }
 }
