@@ -1,18 +1,16 @@
 {
-  "version": "1.28.0",
+  "version": "1.29.0",
   "date": "2026-12-29",
-  "size": 324533,
-  "sha256": "af51fd4ab3c4e64864a891cc736bccb374814d8bc4745bcb5a24f604411feb3f",
+  "size": 328629,
+  "sha256": "78b4003d0e320b42b09dde58bc9d7b5d245d839262c3135ac053b5de8f27bf48",
   "notes": {
     "en": [
-      "Adding a movie or series uses your last choices. These are now shown below the button: the folder, the profile and what you monitor. Tap Change to adjust them, also for the next time.",
-      "The plus button on a card first asks where the title should go if you have more than one root folder.",
-      "There is a link to ArrDeck on GitHub at the bottom of the settings."
+      "Get a notification when there is a new version of ArrDeck. Turn it on in Settings > Notifications. Tap the notification to see what is new.",
+      "You can now also check for news from Sonarr, Radarr and Seerr every 2, 4, 6 or 12 hours, which saves battery."
     ],
     "nl": [
-      "Een film of serie toevoegen gaat met je laatste keuzes. Die staan nu onder de knop: de map, het profiel en wat je volgt. Met Wijzigen pas je ze aan, ook voor de volgende keer.",
-      "De plusknop op een kaart vraagt eerst waar de titel heen moet als je meer dan één hoofdmap hebt.",
-      "Onderaan de instellingen staat een link naar ArrDeck op GitHub."
+      "Krijg een melding als er een nieuwe versie van ArrDeck is. Zet het aan bij Instellingen > Meldingen. Tik op de melding om te zien wat er nieuw is.",
+      "Laat ook elke 2, 4, 6 of 12 uur controleren op nieuws van Sonarr, Radarr en Seerr. Dat spaart accu."
     ]
   }
 }

@@ -15,7 +15,7 @@ An Android app to manage your media server from your phone. ArrDeck talks direct
 - **Requests:** Seerr, Overseerr and Jellyseerr
 - **Search:** Newznab, Prowlarr, NZBHydra2, Jackett and Spotweb, all at once
 - **Dashboard:** discover movies and series, a calendar, what's coming up and the state of your servers
-- **Notifications** from Sonarr, Radarr and Seerr, even when the app is closed
+- **Notifications** from Sonarr, Radarr and Seerr, and for new versions of ArrDeck, even when the app is closed
 - English and Dutch
 
 You only connect what you use. The rest stays out of sight.
