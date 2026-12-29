@@ -2,16 +2,16 @@
   "version": "1.28.0",
   "date": "2026-12-29",
   "size": 324533,
-  "sha256": "8452cfd8ffee29e4a01311b4d5318ee4f4773076f0a30f8c16847c2089e5e4bf",
+  "sha256": "af51fd4ab3c4e64864a891cc736bccb374814d8bc4745bcb5a24f604411feb3f",
   "notes": {
     "en": [
-      "When you add a movie or series, the folder and profile it will use are now shown below the button. Tap it to change them.",
-      "When you add from a card with the plus button, the message now also names the folder.",
+      "Adding a movie or series uses your last choices. These are now shown below the button: the folder, the profile and what you monitor. Tap Change to adjust them, also for the next time.",
+      "The plus button on a card first asks where the title should go if you have more than one root folder.",
       "There is a link to ArrDeck on GitHub at the bottom of the settings."
     ],
     "nl": [
-      "Bij het toevoegen van een film of serie staat nu onder de knop in welke map en met welk profiel hij komt. Tik erop om dat te wijzigen.",
-      "Voeg je toe met de plusknop op een kaart, dan zegt de melding ook in welke map hij staat.",
+      "Een film of serie toevoegen gaat met je laatste keuzes. Die staan nu onder de knop: de map, het profiel en wat je volgt. Met Wijzigen pas je ze aan, ook voor de volgende keer.",
+      "De plusknop op een kaart vraagt eerst waar de titel heen moet als je meer dan één hoofdmap hebt.",
       "Onderaan de instellingen staat een link naar ArrDeck op GitHub."
     ]
   }

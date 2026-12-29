@@ -2,8 +2,8 @@
 
 ## 1.28.0 (2026-12-29)
 
-- When you add a movie or series, the folder and profile it will use are now shown below the button. Tap it to change them.
-- When you add from a card with the plus button, the message now also names the folder.
+- Adding a movie or series uses your last choices. These are now shown below the button: the folder, the profile and what you monitor. Tap Change to adjust them, also for the next time.
+- The plus button on a card first asks where the title should go if you have more than one root folder.
 - There is a link to ArrDeck on GitHub at the bottom of the settings.
 
 ## 1.27.0.2 (2026-12-28)
