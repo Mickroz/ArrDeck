@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.30.0 (2026-12-29)
+
+- Share the IMDb link of a movie or series through your other apps, with the share button next to View on IMDb.
+- Share the link to ArrDeck on GitHub, with the share button at the bottom of the settings.
+
 ## 1.29.0 (2026-12-29)
 
 - Get a notification when there is a new version of ArrDeck. Turn it on in Settings > Notifications. Tap the notification to see what is new.

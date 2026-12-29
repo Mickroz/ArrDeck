@@ -1,16 +1,16 @@
 {
-  "version": "1.29.0",
+  "version": "1.30.0",
   "date": "2026-12-29",
   "size": 328629,
-  "sha256": "78b4003d0e320b42b09dde58bc9d7b5d245d839262c3135ac053b5de8f27bf48",
+  "sha256": "d2a085511fa846cf586265c18afbf96ba1cb8246658a414f78386e08ab7372e2",
   "notes": {
     "en": [
-      "Get a notification when there is a new version of ArrDeck. Turn it on in Settings > Notifications. Tap the notification to see what is new.",
-      "You can now also check for news from Sonarr, Radarr and Seerr every 2, 4, 6 or 12 hours, which saves battery."
+      "Share the IMDb link of a movie or series through your other apps, with the share button next to View on IMDb.",
+      "Share the link to ArrDeck on GitHub, with the share button at the bottom of the settings."
     ],
     "nl": [
-      "Krijg een melding als er een nieuwe versie van ArrDeck is. Zet het aan bij Instellingen > Meldingen. Tik op de melding om te zien wat er nieuw is.",
-      "Laat ook elke 2, 4, 6 of 12 uur controleren op nieuws van Sonarr, Radarr en Seerr. Dat spaart accu."
+      "Deel de IMDb-link van een film of serie via je andere apps, met de deelknop naast Bekijk op IMDb.",
+      "Deel de link naar ArrDeck op GitHub, met de deelknop onderaan de instellingen."
     ]
   }
 }
