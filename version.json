@@ -1,16 +1,18 @@
 {
-  "version": "1.30.0",
+  "version": "1.31.0",
   "date": "2026-12-29",
   "size": 328629,
-  "sha256": "d2a085511fa846cf586265c18afbf96ba1cb8246658a414f78386e08ab7372e2",
+  "sha256": "8348416ecd1c726340fde85fb60cc41c9e893b9387a3959d3bf605f06b13bd56",
   "notes": {
     "en": [
-      "Share the IMDb link of a movie or series through your other apps, with the share button next to View on IMDb.",
-      "Share the link to ArrDeck on GitHub, with the share button at the bottom of the settings."
+      "ArrDeck checks for updates when you open it, at most every 6 hours. You can always check yourself.",
+      "The window about a new version now appears only once per version. After that, a dot on the menu shows the way.",
+      "Turning on the notification for new versions no longer starts a check. In the background, ArrDeck only checks if nothing has been checked for a day."
     ],
     "nl": [
-      "Deel de IMDb-link van een film of serie via je andere apps, met de deelknop naast Bekijk op IMDb.",
-      "Deel de link naar ArrDeck op GitHub, met de deelknop onderaan de instellingen."
+      "ArrDeck kijkt bij het openen op updates, hooguit elke 6 uur. Zelf controleren kan altijd.",
+      "Het venster over een nieuwe versie komt nog maar één keer per versie. Daarna wijst een stipje op het menu je de weg.",
+      "De melding over een nieuwe versie aanzetten start geen controle meer. Op de achtergrond kijkt ArrDeck alleen als er een dag lang niet is gecontroleerd."
     ]
   }
 }
