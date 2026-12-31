@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.35.0.1 (2026-12-31)
+
+- About Couplarr now also shows whether you get a notification for a new version. Tap it to change that under Notifications.
+
 ## 1.35.0 (2026-12-31)
 
 - Everything about a dashboard tab is now in one place: under Settings > Dashboard and menu > Dashboard, tap the tab for its name, color, icon and cards.

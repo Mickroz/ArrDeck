@@ -1,20 +1,14 @@
 {
-  "version": "1.35.0",
+  "version": "1.35.0.1",
   "date": "2026-12-31",
   "size": 332723,
-  "sha256": "4ede4e5bb0fc26ad472c36daa9fc3bb10a5e701f8e42171a2f8bc4b32c2711a6",
+  "sha256": "062ae68d4ea251356f0afe072bdc9af09151febd87d708ddb27a09a1ffef9e77",
   "notes": {
     "en": [
-      "Everything about a dashboard tab is now in one place: under Settings > Dashboard and menu > Dashboard, tap the tab for its name, color, icon and cards.",
-      "On Coming up and Watching now, the sliders open the options of that card. You choose per tab whether Watching now moves on automatically.",
-      "The calendar view is set on the Calendar tab.",
-      "Interface is the new place for theme, language, Clear search field and Show what’s new after an update."
+      "About Couplarr now also shows whether you get a notification for a new version. Tap it to change that under Notifications."
     ],
     "nl": [
-      "Alles over een dashboardtab staat nu bij elkaar: tik bij Instellingen > Dashboard en menu > Dashboard op de tab voor de naam, de kleur, het icoon en de kaarten.",
-      "Bij Komt eraan en Nu bekeken open je met de schuifjes de opties van die kaart. Of Nu bekeken vanzelf doorloopt, kies je per tab.",
-      "De weergave van de kalender staat bij de tab Kalender.",
-      "Interface is de nieuwe plek voor thema, taal, Zoekveld leegmaken en Nieuws tonen na een update."
+      "Bij Over Couplarr zie je nu ook of je een melding krijgt bij een nieuwe versie. Tik erop om dat bij Meldingen aan te passen."
     ]
   }
 }
