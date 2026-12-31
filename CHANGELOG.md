@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.36.0 (2026-12-31)
+
+- Lidarr is here, for your music. Connect it under Settings > Services > Add service.
+- Browse your artists, albums and tracks, choose what to monitor, search what is missing or pick a release yourself. Add artists and single albums with the plus button.
+- Queue, history, manual import, your own filters and the server tab work just like they do for Sonarr and Radarr.
+- New Music tab for the dashboard, with what is coming up, downloading and just arrived. Albums also appear in the calendar and on the overview.
+- Notifications and links to Couplarr now work for Lidarr too, with an updated Pushover script.
+
 ## 1.35.0.1 (2026-12-31)
 
 - About Couplarr now also shows whether you get a notification for a new version. Tap it to change that under Notifications.

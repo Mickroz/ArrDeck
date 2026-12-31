@@ -11,13 +11,14 @@ An Android app to manage your media server from your phone. Couplarr talks direc
 ## What it does
 
 - **Series and movies:** Sonarr and Radarr, with library, queue, history, manual import and your own filters
+- **Music:** Lidarr, with artists, albums, queue, history and manual import
 - **Usenet:** SABnzbd and NZBGet
 - **Torrents:** Transmission, qBittorrent, Deluge, uTorrent and rTorrent/ruTorrent
 - **Subtitles:** Bazarr
 - **Requests:** Seerr, Overseerr and Jellyseerr
 - **Search:** Newznab, Prowlarr, NZBHydra2, Jackett and Spotweb, all at once
-- **Dashboard:** discover movies and series, a calendar, what's coming up and the state of your servers
-- **Notifications** from Sonarr, Radarr and Seerr, and for new versions of Couplarr, even when the app is closed
+- **Dashboard:** discover movies and series, a music tab, a calendar, what's coming up and the state of your servers
+- **Notifications** from Sonarr, Radarr, Lidarr and Seerr, and for new versions of Couplarr, even when the app is closed
 - English and Dutch
 
 You only connect what you use. The rest stays out of sight.
@@ -58,6 +59,7 @@ Every [release](https://github.com/Mickroz/Couplarr/releases) has these files:
 |---|---|---|
 | Sonarr | `http://server:8989` | Settings > General |
 | Radarr | `http://server:7878` | Settings > General |
+| Lidarr | `http://server:8686` | Settings > General |
 | SABnzbd | `http://server:8080` | Config > General (the full API key, not the NZB key) |
 | NZBGet | `http://server:6789` | Settings > Security (ControlUsername and ControlPassword) |
 | Transmission | `http://server:9091` | Your login, if you use one |
@@ -74,7 +76,7 @@ Every [release](https://github.com/Mickroz/Couplarr/releases) has these files:
 
 ## Server agent (optional)
 
-Disk space already comes from Sonarr, Radarr, SABnzbd and NZBGet. To see processor and memory too, run this small read-only agent on the server. You need Docker with Compose.
+Disk space already comes from Sonarr, Radarr, Lidarr, SABnzbd and NZBGet. To see processor and memory too, run this small read-only agent on the server. You need Docker with Compose.
 
 Download `server-agent.zip`, unpack it on the server and run:
 
@@ -91,12 +93,12 @@ Keep the port on your home network or VPN. Don't expose it to the internet.
 
 ## Pushover with links to the app (optional)
 
-These messages contain a link that opens the right movie, series or request in Couplarr. Download `notifications.zip`.
+These messages contain a link that opens the right movie, series, album or request in Couplarr. Download `notifications.zip`.
 
-**Radarr and Sonarr**
+**Radarr, Sonarr and Lidarr**
 
 1. Enter your Pushover app token and user key at the top of `couplarr-pushover.sh`.
-2. Put the file somewhere Radarr and Sonarr can reach, for example `/config` in Docker, and make it executable with `chmod +x couplarr-pushover.sh`.
+2. Put the file somewhere these programs can reach, for example `/config` in Docker, and make it executable with `chmod +x couplarr-pushover.sh`.
 3. Go to Settings > Connect > + > Custom Script, select the file, and turn on the grab, import and upgrade events.
 4. Press Test.
 
@@ -114,6 +116,7 @@ You can open Couplarr from any other app:
 |---|---|
 | `couplarr://radarr?tmdbId=603` | A movie (`movieId`, Radarr's own number, also works) |
 | `couplarr://sonarr?tvdbId=81189` | A series (`seriesId`, Sonarr's own number, also works) |
+| `couplarr://lidarr?artistId=2` | An artist (`albumId` for an album), with Lidarr's own number |
 | `couplarr://seerr?requestId=12` | A request (`issueId` for an issue) |
 | `couplarr://sonarr/queue` | A tab: `library`, `queue`, `history` or `server` |
 | `couplarr://torrents`, `couplarr://usenet`, `couplarr://search` | Whichever program you use for that |
