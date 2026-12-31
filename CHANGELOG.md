@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.34.0 (2026-12-31)
+
+- Settings now fits on one screen. Each topic is one line that shows its current state and opens its own screen.
+- If a service is not reachable, you see it right away at the top of Settings.
+- Buttons such as Go to settings open the right part directly.
+
 ## 1.33.0 (2026-12-31)
 
 - Settings is shorter: you only see the services you have connected. Find the others under Add service.

@@ -118,7 +118,7 @@ You can open Couplarr from any other app:
 | `couplarr://sonarr/queue` | A tab: `library`, `queue`, `history` or `server` |
 | `couplarr://torrents`, `couplarr://usenet`, `couplarr://search` | Whichever program you use for that |
 
-The app lists all links for your own services under Settings > Links. A link only opens a screen and never performs an action.
+The app lists all links for your own services under Settings > Links > Links to Couplarr. A link only opens a screen and never performs an action.
 
 ## Privacy
 

@@ -1,16 +1,18 @@
 {
-  "version": "1.33.0",
+  "version": "1.34.0",
   "date": "2026-12-31",
-  "size": 328629,
-  "sha256": "0d79bd644ba04089eaddaa288cd06df72058478e1ed17dbe2d1a4ac5e6a255e8",
+  "size": 332725,
+  "sha256": "290e3cb23348e2154ea8b21c414f0124a08795e6755313ff12c06221f0f7684e",
   "notes": {
     "en": [
-      "Settings is shorter: you only see the services you have connected. Find the others under Add service.",
-      "Indexers have their own section, including NZBHydra2."
+      "Settings now fits on one screen. Each topic is one line that shows its current state and opens its own screen.",
+      "If a service is not reachable, you see it right away at the top of Settings.",
+      "Buttons such as Go to settings open the right part directly."
     ],
     "nl": [
-      "Instellingen is korter: je ziet alleen nog de diensten die je hebt gekoppeld. De rest vind je onder Dienst toevoegen.",
-      "Indexers hebben een eigen blok, met NZBHydra2 erbij."
+      "Instellingen past nu op één scherm. Elk onderwerp is één regel met de stand erbij en heeft een eigen scherm.",
+      "Is een dienst niet bereikbaar, dan zie je dat meteen bovenaan Instellingen.",
+      "Knoppen als Naar instellingen openen direct het juiste onderdeel."
     ]
   }
 }
