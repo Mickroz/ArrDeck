@@ -1,10 +1,12 @@
-# ArrDeck
+# Couplarr
 
-An Android app to manage your media server from your phone. ArrDeck talks directly to your own services, with no server or account in between.
+An Android app to manage your media server from your phone. Couplarr talks directly to your own services, with no server or account in between.
 
-[**Download the latest version**](https://github.com/Mickroz/ArrDeck/releases/latest)
+[**Download the latest version**](https://github.com/Mickroz/Couplarr/releases/latest)
 
-![ArrDeck: movies, series library and series details](docs/screenshots.png)
+![Couplarr: movies, series library and series details](docs/screenshots.png)
+
+> **Coming from ArrDeck?** Couplarr is the new name of ArrDeck. It installs as a separate app, so your settings don't move by themselves: make a backup in ArrDeck, restore it in Couplarr, then remove ArrDeck. Server agents keep working as they are. Links now start with `couplarr://` instead of `arrdeck://`, so use the new Pushover script and Seerr payload from `notifications.zip`, or replace the name in your own.
 
 ## What it does
 
@@ -15,7 +17,7 @@ An Android app to manage your media server from your phone. ArrDeck talks direct
 - **Requests:** Seerr, Overseerr and Jellyseerr
 - **Search:** Newznab, Prowlarr, NZBHydra2, Jackett and Spotweb, all at once
 - **Dashboard:** discover movies and series, a calendar, what's coming up and the state of your servers
-- **Notifications** from Sonarr, Radarr and Seerr, and for new versions of ArrDeck, even when the app is closed
+- **Notifications** from Sonarr, Radarr and Seerr, and for new versions of Couplarr, even when the app is closed
 - English and Dutch
 
 You only connect what you use. The rest stays out of sight.
@@ -24,30 +26,31 @@ You only connect what you use. The rest stays out of sight.
 
 Requires Android 8 or newer.
 
-1. Download [`ArrDeck.apk`](https://github.com/Mickroz/ArrDeck/releases/latest/download/ArrDeck.apk) on your phone and open it.
+1. Download [`Couplarr.apk`](https://github.com/Mickroz/Couplarr/releases/latest/download/Couplarr.apk) on your phone and open it.
 2. Allow your browser to install apps if Android asks for it.
-3. Open ArrDeck, go to Settings and add your first service.
+3. Open Couplarr, go to Settings and add your first service.
 
 Or from a computer:
 
 ```bash
-adb install -r ArrDeck.apk
+adb install -r Couplarr.apk
 ```
 
 ### Updates
 
-ArrDeck checks this page for a new version at most once a day and shows you what's new. Tap Download, then open the file to install it. You can turn the check off under Settings > About ArrDeck, or check yourself there.
+Couplarr checks this page for a new version when you open it, at most every 6 hours, and shows you what's new. Tap Download, then open the file to install it. You can turn the check off under Settings > About Couplarr, or check yourself there.
 
 ## Downloads
 
-Every [release](https://github.com/Mickroz/ArrDeck/releases) has these files:
+Every [release](https://github.com/Mickroz/Couplarr/releases) has these files:
 
 | File | What it is |
 |---|---|
-| `ArrDeck.apk` | The app |
+| `Couplarr.apk` | The app |
 | `server-agent.zip` | Optional: shows processor and memory of your servers |
 | `notifications.zip` | Optional: Pushover messages with links that open the app |
-| `ArrDeck-complete.zip` | Everything in one file |
+| `Couplarr-complete.zip` | Everything in one file |
+| `ArrDeck.apk` | Only for people who still have ArrDeck: its last version, which helps you switch |
 
 ## Connect your services
 
@@ -77,7 +80,7 @@ Download `server-agent.zip`, unpack it on the server and run:
 
 ```bash
 cd server-agent
-echo "ARRDECK_TOKEN=$(openssl rand -hex 16)" > .env
+echo "COUPLARR_TOKEN=$(openssl rand -hex 16)" > .env
 docker compose up -d
 cat .env
 ```
@@ -88,12 +91,12 @@ Keep the port on your home network or VPN. Don't expose it to the internet.
 
 ## Pushover with links to the app (optional)
 
-These messages contain a link that opens the right movie, series or request in ArrDeck. Download `notifications.zip`.
+These messages contain a link that opens the right movie, series or request in Couplarr. Download `notifications.zip`.
 
 **Radarr and Sonarr**
 
-1. Enter your Pushover app token and user key at the top of `arrdeck-pushover.sh`.
-2. Put the file somewhere Radarr and Sonarr can reach, for example `/config` in Docker, and make it executable with `chmod +x arrdeck-pushover.sh`.
+1. Enter your Pushover app token and user key at the top of `couplarr-pushover.sh`.
+2. Put the file somewhere Radarr and Sonarr can reach, for example `/config` in Docker, and make it executable with `chmod +x couplarr-pushover.sh`.
 3. Go to Settings > Connect > + > Custom Script, select the file, and turn on the grab, import and upgrade events.
 4. Press Test.
 
@@ -105,15 +108,15 @@ These messages contain a link that opens the right movie, series or request in A
 
 ## Links
 
-You can open ArrDeck from any other app:
+You can open Couplarr from any other app:
 
 | Link | Opens |
 |---|---|
-| `arrdeck://radarr?tmdbId=603` | A movie (`movieId`, Radarr's own number, also works) |
-| `arrdeck://sonarr?tvdbId=81189` | A series (`seriesId`, Sonarr's own number, also works) |
-| `arrdeck://seerr?requestId=12` | A request (`issueId` for an issue) |
-| `arrdeck://sonarr/queue` | A tab: `library`, `queue`, `history` or `server` |
-| `arrdeck://torrents`, `arrdeck://usenet`, `arrdeck://search` | Whichever program you use for that |
+| `couplarr://radarr?tmdbId=603` | A movie (`movieId`, Radarr's own number, also works) |
+| `couplarr://sonarr?tvdbId=81189` | A series (`seriesId`, Sonarr's own number, also works) |
+| `couplarr://seerr?requestId=12` | A request (`issueId` for an issue) |
+| `couplarr://sonarr/queue` | A tab: `library`, `queue`, `history` or `server` |
+| `couplarr://torrents`, `couplarr://usenet`, `couplarr://search` | Whichever program you use for that |
 
 The app lists all links for your own services under Settings > Links. A link only opens a screen and never performs an action.
 
@@ -121,12 +124,12 @@ The app lists all links for your own services under Settings > Links. A link onl
 
 - Addresses, logins and API keys are stored encrypted on your phone and only sent to the service they belong to.
 - There is no tracking and there are no ads.
-- ArrDeck contacts other sites for posters, the discovery and score sources you turn on, the logos of your indexers, and GitHub to check for updates.
+- Couplarr contacts other sites for posters, the discovery and score sources you turn on, the logos of your indexers, and GitHub to check for updates.
 
 ## Good to know
 
-ArrDeck is an independent project. It isn't affiliated with or endorsed by any of the programs and sites named here. It uses TMDB and Trakt but is not endorsed or certified by them.
+Couplarr is an independent project. It isn't affiliated with or endorsed by any of the programs and sites named here. It uses TMDB and Trakt but is not endorsed or certified by them.
 
-Found a problem? [Open an issue](https://github.com/Mickroz/ArrDeck/issues) and mention your Android version, the version of ArrDeck and the service. Leave out API keys and addresses.
+Found a problem? [Open an issue](https://github.com/Mickroz/Couplarr/issues) and mention your Android version, the version of Couplarr and the service. Leave out API keys and addresses.
 
 All changes per version are in the [changelog](CHANGELOG.md).

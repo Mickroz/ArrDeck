@@ -1,4 +1,4 @@
-// ArrDeck agent: reports this server's CPU, memory, network and disks to the app.
+// Couplarr agent: reports this server's CPU, memory, network and disks to the app.
 // One file, no dependencies. Read-only: there is nothing to control.
 import http from 'node:http';
 import crypto from 'node:crypto';
@@ -106,4 +106,4 @@ http.createServer(async (req, res) => {
   if (req.method !== 'GET' || req.url !== '/stats') return send(404, { error: 'Not found' });
   if (!crypto.timingSafeEqual(hash(req.headers['x-token']), hash(TOKEN))) return send(401, { error: 'Wrong token' });
   try { send(200, await serverStats()); } catch (e) { send(500, { error: e.message }); }
-}).listen(Number(process.env.PORT) || 3190, () => console.log('ArrDeck agent is listening'));
+}).listen(Number(process.env.PORT) || 3190, () => console.log('Couplarr agent is listening'));

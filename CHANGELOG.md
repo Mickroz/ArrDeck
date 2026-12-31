@@ -1,26 +1,33 @@
 # Changelog
 
+## 1.32.0.1 (2026-12-31)
+
+- ArrDeck is now called Couplarr, with a new icon.
+- Couplarr is a separate app. Restore your backup from ArrDeck and then remove ArrDeck.
+- Links now start with couplarr:// instead of arrdeck://. Update your Pushover script or webhook to match.
+- Fixed: after restoring a backup or changing the language, cards on the dashboard could show an error.
+
 ## 1.31.0 (2026-12-29)
 
-- ArrDeck checks for updates when you open it, at most every 6 hours. You can always check yourself.
+- Couplarr checks for updates when you open it, at most every 6 hours. You can always check yourself.
 - The window about a new version now appears only once per version. After that, a dot on the menu shows the way.
-- Turning on the notification for new versions no longer starts a check. In the background, ArrDeck only checks if nothing has been checked for a day.
+- Turning on the notification for new versions no longer starts a check. In the background, Couplarr only checks if nothing has been checked for a day.
 
 ## 1.30.0 (2026-12-29)
 
 - Share the IMDb link of a movie or series through your other apps, with the share button next to View on IMDb.
-- Share the link to ArrDeck on GitHub, with the share button at the bottom of the settings.
+- Share the link to Couplarr on GitHub, with the share button at the bottom of the settings.
 
 ## 1.29.0 (2026-12-29)
 
-- Get a notification when there is a new version of ArrDeck. Turn it on in Settings > Notifications. Tap the notification to see what is new.
+- Get a notification when there is a new version of Couplarr. Turn it on in Settings > Notifications. Tap the notification to see what is new.
 - You can now also check for news from Sonarr, Radarr and Seerr every 2, 4, 6 or 12 hours, which saves battery.
 
 ## 1.28.0 (2026-12-29)
 
 - Adding a movie or series uses your last choices. These are now shown below the button: the folder, the profile and what you monitor. Tap Change to adjust them, also for the next time.
 - The plus button on a card first asks where the title should go if you have more than one root folder.
-- There is a link to ArrDeck on GitHub at the bottom of the settings.
+- There is a link to Couplarr on GitHub at the bottom of the settings.
 
 ## 1.27.0.2 (2026-12-28)
 
@@ -28,11 +35,11 @@
 
 ## 1.27.0.1 (2026-12-28)
 
-- Updates are now downloaded through your browser. ArrDeck no longer installs apps itself or asks permission for it, which is probably why Google Play Protect flagged the app as harmful.
+- Updates are now downloaded through your browser. Couplarr no longer installs apps itself or asks permission for it, which is probably why Google Play Protect flagged the app as harmful.
 
 ## 1.27.0 (2026-12-28)
 
-- Update from within the app. ArrDeck checks GitHub at most once a day, shows what’s new and only installs when you say so. You can turn this off under Settings > About ArrDeck.
+- Update from within the app. Couplarr checks GitHub at most once a day, shows what’s new and only installs when you say so. You can turn this off under Settings > About Couplarr.
 - The server agent and the Pushover script are now in English.
 
 ## 1.26.0.2 (2026-12-28)
@@ -50,8 +57,8 @@
 
 ## 1.25.0 (2026-12-28)
 
-- ArrDeck is now available in English. The app follows your phone’s language; under Settings > Appearance you can choose Dutch or English yourself.
-- Links to a tab also work with English names, such as arrdeck://sonarr/queue.
+- Couplarr is now available in English. The app follows your phone’s language; under Settings > Appearance you can choose Dutch or English yourself.
+- Links to a tab also work with English names, such as couplarr://sonarr/queue.
 
 ## 1.24.0.1 (2026-12-27)
 
@@ -59,15 +66,15 @@
 
 ## 1.24.0 (2026-12-27)
 
-- Press and hold the ArrDeck icon to jump straight to a section. You see what’s in your menu, in the same order.
+- Press and hold the Couplarr icon to jump straight to a section. You see what’s in your menu, in the same order.
 
 ## 1.23.0 (2026-12-27)
 
-- General links that work with any program: arrdeck://torrents, arrdeck://usenet and arrdeck://search. Links with the name of a program keep working.
+- General links that work with any program: couplarr://torrents, couplarr://usenet and couplarr://search. Links with the name of a program keep working.
 
 ## 1.22.0 (2026-12-27)
 
-- An explanation of links to ArrDeck under Settings > Links. You see which links exist for your services, and can copy and try them.
+- An explanation of links to Couplarr under Settings > Links. You see which links exist for your services, and can copy and try them.
 
 ## 1.21.0 (2026-12-27)
 
@@ -80,22 +87,22 @@
 
 ## 1.19.0.1 (2026-12-27)
 
-- Fixed: an arrdeck link you share with ArrDeck as text now opens the right screen, instead of the window for adding a download.
-- Links to movies and series also work with a TMDB or TVDB number, such as arrdeck://radarr?tmdbId=603.
+- Fixed: an couplarr link you share with Couplarr as text now opens the right screen, instead of the window for adding a download.
+- Links to movies and series also work with a TMDB or TVDB number, such as couplarr://radarr?tmdbId=603.
 
 ## 1.19.0 (2026-12-26)
 
-- Open links from outside in ArrDeck, for example arrdeck://radarr?movieId=3, arrdeck://sonarr?seriesId=1 or arrdeck://seerr?requestId=12. Handy in Pushover or ntfy messages.
+- Open links from outside in Couplarr, for example couplarr://radarr?movieId=3, couplarr://sonarr?seriesId=1 or couplarr://seerr?requestId=12. Handy in Pushover or ntfy messages.
 
 ## 1.18.0 (2026-12-26)
 
 - The search field in your library is cleared after you open a movie or series you searched for. You can turn this off under Settings > Appearance.
-- You can turn off this news after an update under Settings > About ArrDeck.
+- You can turn off this news after an update under Settings > About Couplarr.
 
 ## 1.17.0 (2026-12-26)
 
-- Notifications from Sonarr, Radarr and Seerr, even when ArrDeck is closed. You choose what you want to know for each service under Settings > Notifications.
-- Tap a notification and ArrDeck opens the movie, series or request.
+- Notifications from Sonarr, Radarr and Seerr, even when Couplarr is closed. You choose what you want to know for each service under Settings > Notifications.
+- Tap a notification and Couplarr opens the movie, series or request.
 
 ## 1.16.0 (2026-12-26)
 

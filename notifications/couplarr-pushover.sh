@@ -1,5 +1,5 @@
 #!/bin/sh
-# Pushover message from Radarr or Sonarr, with a link that opens the movie or series in ArrDeck.
+# Pushover message from Radarr or Sonarr, with a link that opens the movie or series in Couplarr.
 # Radarr/Sonarr: Settings > Connect > + > Custom Script, and select this file.
 
 TOKEN="your-pushover-app-token"
@@ -22,17 +22,17 @@ fi
 
 in=""; [ -n "$quality" ] && in=" in $quality"
 case "$event" in
-  Test) title="Test from $name"; text="It works. Tap the link to open $name in ArrDeck." ;;
+  Test) title="Test from $name"; text="It works. Tap the link to open $name in Couplarr." ;;
   Grab) text="${ep}found${in}, downloading" ;;
   Download) if [ "$upgrade" = "True" ]; then text="${ep}replaced by a better version${in}"; else text="${ep}downloaded${in}"; fi ;;
   ManualInteractionRequired) text="The download needs your help" ;;
   *) exit 0 ;; # other events: no message
 esac
 
-link="arrdeck://$app"; [ -n "$id" ] && link="$link?$param=$id"
+link="couplarr://$app"; [ -n "$id" ] && link="$link?$param=$id"
 
 # -f: with a wrong key, the test button in Radarr or Sonarr reports an error
 curl -fsS --max-time 20 https://api.pushover.net/1/messages.json \
   --data-urlencode "token=$TOKEN" --data-urlencode "user=$USER_KEY" \
   --data-urlencode "title=$title" --data-urlencode "message=$text" \
-  --data-urlencode "url=$link" --data-urlencode "url_title=Open in ArrDeck" > /dev/null
+  --data-urlencode "url=$link" --data-urlencode "url_title=Open in Couplarr" > /dev/null
