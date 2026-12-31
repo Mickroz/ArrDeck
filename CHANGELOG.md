@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.33.0 (2026-12-31)
+
+- Settings is shorter: you only see the services you have connected. Find the others under Add service.
+- Indexers have their own section, including NZBHydra2.
+
 ## 1.32.0.1 (2026-12-31)
 
 - ArrDeck is now called Couplarr, with a new icon.
