@@ -1,20 +1,16 @@
 {
-  "version": "1.32.0.1",
+  "version": "1.33.0",
   "date": "2026-12-31",
   "size": 328629,
-  "sha256": "3ceeb7b5f9e0436c611348d17cd519ddd08b38c602d6f9b103e9ce555e6f86a3",
+  "sha256": "0d79bd644ba04089eaddaa288cd06df72058478e1ed17dbe2d1a4ac5e6a255e8",
   "notes": {
     "en": [
-      "ArrDeck is now called Couplarr, with a new icon.",
-      "Couplarr is a separate app. Restore your backup from ArrDeck and then remove ArrDeck.",
-      "Links now start with couplarr:// instead of arrdeck://. Update your Pushover script or webhook to match.",
-      "Fixed: after restoring a backup or changing the language, cards on the dashboard could show an error."
+      "Settings is shorter: you only see the services you have connected. Find the others under Add service.",
+      "Indexers have their own section, including NZBHydra2."
     ],
     "nl": [
-      "ArrDeck heet voortaan Couplarr, met een nieuw icoon.",
-      "Couplarr is een aparte app. Zet je backup uit ArrDeck terug en verwijder ArrDeck daarna.",
-      "Links beginnen nu met couplarr:// in plaats van arrdeck://. Pas je Pushover-script of webhook daarop aan.",
-      "Opgelost: na het terugzetten van een backup of een andere taal konden kaarten op het dashboard een foutmelding tonen."
+      "Instellingen is korter: je ziet alleen nog de diensten die je hebt gekoppeld. De rest vind je onder Dienst toevoegen.",
+      "Indexers hebben een eigen blok, met NZBHydra2 erbij."
     ]
   }
 }
