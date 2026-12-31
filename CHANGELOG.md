@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.35.0 (2026-12-31)
+
+- Everything about a dashboard tab is now in one place: under Settings > Dashboard and menu > Dashboard, tap the tab for its name, color, icon and cards.
+- On Coming up and Watching now, the sliders open the options of that card. You choose per tab whether Watching now moves on automatically.
+- The calendar view is set on the Calendar tab.
+- Interface is the new place for theme, language, Clear search field and Show what’s new after an update.
+
 ## 1.34.0 (2026-12-31)
 
 - Settings now fits on one screen. Each topic is one line that shows its current state and opens its own screen.
