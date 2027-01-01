@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.37.0 (2027-01-01)
+
+- Connect Emby, Jellyfin and Silo as media players, under Settings > Services and indexers > Media players. You can add several servers of the same kind.
+- New Watching tab for the dashboard: who is watching, what, on which device and how far along. You also see whether the server has to convert video or audio.
+- New Active streams card on Movies and Series. It only appears while someone is watching, and you can hide it in the layout of the tab.
+- Open the web version of your media player from the Watching tab.
+
 ## 1.36.0 (2026-12-31)
 
 - Lidarr is here, for your music. Connect it under Settings > Services > Add service.

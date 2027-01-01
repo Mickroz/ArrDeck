@@ -1,22 +1,20 @@
 {
-  "version": "1.36.0",
-  "date": "2026-12-31",
-  "size": 349464,
-  "sha256": "518f4eafffe2aa6c7cab30922cf34e48f7eb0d5350bf872cea6c5d6ff9b9e7bc",
+  "version": "1.37.0",
+  "date": "2027-01-01",
+  "size": 357800,
+  "sha256": "d2d59e9a5657056a245cc734b30b50c266d694032a1d2d5fbbe71e6b45ee247f",
   "notes": {
     "en": [
-      "Lidarr is here, for your music. Connect it under Settings > Services > Add service.",
-      "Browse your artists, albums and tracks, choose what to monitor, search what is missing or pick a release yourself. Add artists and single albums with the plus button.",
-      "Queue, history, manual import, your own filters and the server tab work just like they do for Sonarr and Radarr.",
-      "New Music tab for the dashboard, with what is coming up, downloading and just arrived. Albums also appear in the calendar and on the overview.",
-      "Notifications and links to Couplarr now work for Lidarr too, with an updated Pushover script."
+      "Connect Emby, Jellyfin and Silo as media players, under Settings > Services and indexers > Media players. You can add several servers of the same kind.",
+      "New Watching tab for the dashboard: who is watching, what, on which device and how far along. You also see whether the server has to convert video or audio.",
+      "New Active streams card on Movies and Series. It only appears while someone is watching, and you can hide it in the layout of the tab.",
+      "Open the web version of your media player from the Watching tab."
     ],
     "nl": [
-      "Lidarr is erbij, voor je muziek. Koppel het bij Instellingen > Diensten > Dienst toevoegen.",
-      "Bekijk je artiesten, albums en nummers, kies wat je volgt, zoek wat ontbreekt of kies zelf een release. Artiesten en losse albums voeg je toe met de plusknop.",
-      "Wachtrij, geschiedenis, handmatig importeren, eigen filters en de servertab werken net als bij Sonarr en Radarr.",
-      "Nieuwe dashboardtab Muziek met wat eraan komt, wordt gedownload en net binnen is. Albums staan ook in de kalender en op het overzicht.",
-      "Meldingen en links naar Couplarr werken nu ook voor Lidarr, met een nieuw Pushover-script."
+      "Koppel Emby, Jellyfin en Silo als mediaspeler, bij Instellingen > Diensten en indexers > Mediaspelers. Meer servers van dezelfde soort kan ook.",
+      "Nieuwe dashboardtab Kijkt nu: wie er kijkt, naar wat, op welk apparaat en hoe ver. Je ziet ook of de server beeld of geluid moet omzetten.",
+      "Nieuwe kaart Actieve streams op Films en Series. Hij is er alleen als er iemand kijkt, en je verbergt hem bij de indeling van de tab.",
+      "Open de webversie van je mediaspeler vanuit Kijkt nu."
     ]
   }
 }
