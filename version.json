@@ -1,20 +1,22 @@
 {
-  "version": "1.37.0",
+  "version": "1.38.0",
   "date": "2027-01-01",
-  "size": 357800,
-  "sha256": "d2d59e9a5657056a245cc734b30b50c266d694032a1d2d5fbbe71e6b45ee247f",
+  "size": 361964,
+  "sha256": "94d4b7bc7efce69a482507d25bde227ad2c5f33a8158631e215b62df5e38f4b9",
   "notes": {
     "en": [
-      "Connect Emby, Jellyfin and Silo as media players, under Settings > Services and indexers > Media players. You can add several servers of the same kind.",
-      "New Watching tab for the dashboard: who is watching, what, on which device and how far along. You also see whether the server has to convert video or audio.",
-      "New Active streams card on Movies and Series. It only appears while someone is watching, and you can hide it in the layout of the tab.",
-      "Open the web version of your media player from the Watching tab."
+      "See what you have already watched on the Movies and Series tabs. A green eye means completely watched, a grey eye with a number is a series you are working on.",
+      "Hide what you have already watched with the new button above the lists.",
+      "To use this, choose for each media player which user or profile the watched status comes from: Settings > Services and indexers > Media players. If you use more than one, they count together.",
+      "The Silo key also needs the scope catalog:read for this.",
+      "Watching shows the device name of Silo without the version number."
     ],
     "nl": [
-      "Koppel Emby, Jellyfin en Silo als mediaspeler, bij Instellingen > Diensten en indexers > Mediaspelers. Meer servers van dezelfde soort kan ook.",
-      "Nieuwe dashboardtab Kijkt nu: wie er kijkt, naar wat, op welk apparaat en hoe ver. Je ziet ook of de server beeld of geluid moet omzetten.",
-      "Nieuwe kaart Actieve streams op Films en Series. Hij is er alleen als er iemand kijkt, en je verbergt hem bij de indeling van de tab.",
-      "Open de webversie van je mediaspeler vanuit Kijkt nu."
+      "Zie op de tabs Films en Series wat je al hebt gezien. Een groen oog is helemaal gezien, een grijs oog met een aantal is een serie waar je mee bezig bent.",
+      "Verberg wat je al hebt gezien met de nieuwe knop boven de lijsten.",
+      "Kies daarvoor bij elke mediaspeler van welke gebruiker of welk profiel de bekeken-status komt: Instellingen > Diensten en indexers > Mediaspelers. Gebruik je er meer, dan tellen ze samen.",
+      "De key van Silo heeft hiervoor ook het recht catalog:read nodig.",
+      "Kijkt nu laat bij Silo de naam van het apparaat zonder versienummer zien."
     ]
   }
 }

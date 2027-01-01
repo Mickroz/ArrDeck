@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.38.0 (2027-01-01)
+
+- See what you have already watched on the Movies and Series tabs. A green eye means completely watched, a grey eye with a number is a series you are working on.
+- Hide what you have already watched with the new button above the lists.
+- To use this, choose for each media player which user or profile the watched status comes from: Settings > Services and indexers > Media players. If you use more than one, they count together.
+- The Silo key also needs the scope catalog:read for this.
+- Watching shows the device name of Silo without the version number.
+
 ## 1.37.0 (2027-01-01)
 
 - Connect Emby, Jellyfin and Silo as media players, under Settings > Services and indexers > Media players. You can add several servers of the same kind.

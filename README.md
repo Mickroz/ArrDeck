@@ -15,7 +15,7 @@ An Android app to manage your media server from your phone. Couplarr talks direc
 - **Usenet:** SABnzbd and NZBGet
 - **Torrents:** Transmission, qBittorrent, Deluge, uTorrent and rTorrent/ruTorrent
 - **Subtitles:** Bazarr
-- **Media players:** Emby, Jellyfin and Silo, to see who is watching what right now
+- **Media players:** Emby, Jellyfin and Silo, to see who is watching what right now and what you have already watched
 - **Requests:** Seerr, Overseerr and Jellyseerr
 - **Search:** Newznab, Prowlarr, NZBHydra2, Jackett and Spotweb, all at once
 - **Dashboard:** discover movies and series, a music tab, a calendar, what's coming up and the state of your servers
@@ -73,7 +73,7 @@ Every [release](https://github.com/Mickroz/Couplarr/releases) has these files:
 | NZBHydra2 | `http://server:5076` | Config > Main |
 | Emby | `http://server:8096` | API key from the advanced settings of the web version |
 | Jellyfin | `http://server:8096` | API key from the dashboard of the web version |
-| Silo | `http://server:8090` | API key of an administrator with only the scope `admin:monitor:read` |
+| Silo | `http://server:8090` | API key of an administrator with the scopes `admin:monitor:read` and `catalog:read` |
 
 - Using a URL base? Add it to the address: `http://server:8989/sonarr`.
 - You can enter a second address for when you're away from home. The app picks the one that works. A VPN such as Tailscale is safer than opening a port.
