@@ -12,7 +12,7 @@ An Android app to manage your media server from your phone. Couplarr talks direc
 
 - **Series and movies:** Sonarr and Radarr, with library, queue, history, manual import and your own filters
 - **Music:** Lidarr, with artists, albums, queue, history and manual import
-- **Books:** Chaptarr, for e-books and audiobooks, with authors, queue, history and missing books
+- **Books:** Chaptarr, for e-books and audiobooks, with authors, queue, history, missing books and manual import
 - **Usenet:** SABnzbd and NZBGet
 - **Torrents:** Transmission, qBittorrent, Deluge, uTorrent and rTorrent/ruTorrent
 - **Subtitles:** Bazarr
@@ -22,7 +22,7 @@ An Android app to manage your media server from your phone. Couplarr talks direc
 - **Requests:** Seerr, Overseerr and Jellyseerr
 - **Search:** Newznab, Prowlarr, NZBHydra2, Jackett and Spotweb, all at once
 - **Dashboard:** discover movies and series, music and books tabs, a calendar, what's coming up and the state of your servers. Or make a custom tab with exactly the cards you want
-- **Notifications** from Sonarr, Radarr, Lidarr and Seerr, and for new versions of Couplarr, even when the app is closed
+- **Notifications** from Sonarr, Radarr, Lidarr, Chaptarr and Seerr, when a download finishes or fails, and for new versions of Couplarr, even when the app is closed
 - English and Dutch
 
 You only connect what you use. The rest stays out of sight.
@@ -80,7 +80,7 @@ Every [release](https://github.com/Mickroz/Couplarr/releases) has these files:
 | Plex | `http://server:32400` | X-Plex-Token of the owner, or empty if your network is allowed without auth in Plex |
 | Emby | `http://server:8096` | API key from the advanced settings of the web version |
 | Jellyfin | `http://server:8096` | API key from the dashboard of the web version |
-| Silo | `http://server:8090` | API key of an administrator with the scopes `admin:monitor:read` and `catalog:read`. If you watch with another account, add a second key from that account with `catalog:read` |
+| Silo | `http://server:8090` | API key of an administrator with the scopes `admin:monitor:read` and `catalog:read`. If you watch with another account, add a second key from that account with `catalog:read`. Scanning libraries only works with an unrestricted key |
 
 - Using a URL base? Add it to the address: `http://server:8989/sonarr`.
 - You can enter a second address for when you're away from home. The app picks the one that works. A VPN such as Tailscale is safer than opening a port.

@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.45.0 (2027-01-02)
+
+- Notifications from Chaptarr: book downloaded, failed or found.
+- Notifications when a download is finished or has failed, from SABnzbd, NZBGet and all torrent clients. Turn them on per client in Settings > Notifications.
+- By default, a download client only reports what you added yourself, so you get nothing twice with Sonarr or Radarr.
+- Manual import for Chaptarr, from a folder or from a download that got stuck.
+- Scan libraries from the page of a media server: Plex, Emby, Jellyfin and Silo.
+
 ## 1.44.0 (2027-01-02)
 
 - New kind of dashboard tab: Custom tab. Choose from all cards of Movies, Series, Music, Books and Overview, in the order you like.
