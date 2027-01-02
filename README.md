@@ -82,15 +82,15 @@ Every [release](https://github.com/Mickroz/Couplarr/releases) has these files:
 | Jellyfin | `http://server:8096` | API key from the dashboard of the web version |
 | Silo | `http://server:8090` | API key of an administrator with the scopes `admin:monitor:read` and `catalog:read`. If you watch with another account, add a second key from that account with `catalog:read` |
 
+- Using a URL base? Add it to the address: `http://server:8989/sonarr`.
+- You can enter a second address for when you're away from home. The app picks the one that works. A VPN such as Tailscale is safer than opening a port.
+
 ### Behind Authelia or Cloudflare Access
 
 Open the service in Couplarr, choose **Add header** and pick Authelia, Cloudflare or your own header. You can copy the headers to your other services with one tap.
 
 - **Authelia:** the rule for the service must be `one_factor`, because a login in a header can't do a second factor. Services that already use the `Authorization` header themselves (NZBGet, Transmission, uTorrent, rTorrent, Tracearr, Jellyfin and Silo) send the login as `Proxy-Authorization`. For those, replace `HeaderAuthorization` with `HeaderProxyAuthorization` under `authn_strategies` in Authelia, or with `HeaderAuthRequestProxyAuthorization` for nginx.
 - **Cloudflare Access:** create a service token and add a policy with the action **Service Auth** to the application.
-
-- Using a URL base? Add it to the address: `http://server:8989/sonarr`.
-- You can enter a second address for when you're away from home. The app picks the one that works. A VPN such as Tailscale is safer than opening a port.
 
 ## Server agent (optional)
 
