@@ -21,7 +21,7 @@ An Android app to manage your media server from your phone. Couplarr talks direc
 - **Behind a sign-in:** custom headers per service, with ready-made fields for Authelia and Cloudflare Access
 - **Requests:** Seerr, Overseerr and Jellyseerr
 - **Search:** Newznab, Prowlarr, NZBHydra2, Jackett and Spotweb, all at once
-- **Dashboard:** discover movies and series, music and books tabs, a calendar, what's coming up and the state of your servers
+- **Dashboard:** discover movies and series, music and books tabs, a calendar, what's coming up and the state of your servers. Or make a custom tab with exactly the cards you want
 - **Notifications** from Sonarr, Radarr, Lidarr and Seerr, and for new versions of Couplarr, even when the app is closed
 - English and Dutch
 

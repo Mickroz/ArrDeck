@@ -1,20 +1,18 @@
 {
-  "version": "1.43.0",
+  "version": "1.44.0",
   "date": "2027-01-02",
-  "size": 411904,
-  "sha256": "1b3c2fbab14b704a39029de455be5a9ca97084f8f31798d99dbba1fe390ea1ff",
+  "size": 416069,
+  "sha256": "df75125f22f7c94d2ed6d98b48a99e46ae19e7e7dd7d3d6b137b9ae82b8091e9",
   "notes": {
     "en": [
-      "Custom headers per service, indexer, media player and server. This way Couplarr also works when there is another sign-in in front.",
-      "For Authelia, enter your username and password; for Cloudflare Access, the Client ID and Client Secret. Enter any other header yourself.",
-      "Copy headers from another service with one tap. They are also sent for posters and notifications.",
-      "If a service redirects you to a sign-in page, the message now tells you what to do."
+      "New kind of dashboard tab: Custom tab. Choose from all cards of Movies, Series, Music, Books and Overview, in the order you like.",
+      "Create one in Settings > Dashboard and menu > Dashboard > Add tab.",
+      "Choose your country under Discovery and scores, for what is in cinemas, release dates, age ratings and where to stream."
     ],
     "nl": [
-      "Eigen headers per dienst, indexer, mediaspeler en server. Zo werkt Couplarr ook als er nog een inlog voor staat.",
-      "Voor Authelia vul je je gebruikersnaam en wachtwoord in, voor Cloudflare Access de Client ID en het Client Secret. Andere headers vul je zelf in.",
-      "Headers neem je met één tik over van een andere dienst. Ze gaan ook mee bij posters en meldingen.",
-      "Stuurt een dienst je door naar een inlogpagina, dan zegt de melding nu wat je kunt doen."
+      "Nieuw soort dashboardtab: Eigen tab. Je kiest zelf uit alle kaarten van Films, Series, Muziek, Boeken en Overzicht, in de volgorde die je wilt.",
+      "Maak er een bij Instellingen > Dashboard en menu > Dashboard > Tab toevoegen.",
+      "Land kiezen bij Ontdekken en scores, voor wat er in de bioscoop draait, de datums, de kijkwijzer en waar je iets kunt streamen."
     ]
   }
 }

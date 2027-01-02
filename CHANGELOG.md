@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.44.0 (2027-01-02)
+
+- New kind of dashboard tab: Custom tab. Choose from all cards of Movies, Series, Music, Books and Overview, in the order you like.
+- Create one in Settings > Dashboard and menu > Dashboard > Add tab.
+- Choose your country under Discovery and scores, for what is in cinemas, release dates, age ratings and where to stream.
+
 ## 1.43.0 (2027-01-02)
 
 - Custom headers per service, indexer, media player and server. This way Couplarr also works when there is another sign-in in front.
