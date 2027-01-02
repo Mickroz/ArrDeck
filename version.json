@@ -1,22 +1,22 @@
 {
-  "version": "1.38.0",
-  "date": "2027-01-01",
-  "size": 361964,
-  "sha256": "94d4b7bc7efce69a482507d25bde227ad2c5f33a8158631e215b62df5e38f4b9",
+  "version": "1.38.1",
+  "date": "2027-01-02",
+  "size": 366130,
+  "sha256": "5cd011849b8fccf6905454c7c6c3bbfbd6085644118864fc936e3982f04d49cc",
   "notes": {
     "en": [
-      "See what you have already watched on the Movies and Series tabs. A green eye means completely watched, a grey eye with a number is a series you are working on.",
-      "Hide what you have already watched with the new button above the lists.",
-      "To use this, choose for each media player which user or profile the watched status comes from: Settings > Services and indexers > Media players. If you use more than one, they count together.",
-      "The Silo key also needs the scope catalog:read for this.",
-      "Watching shows the device name of Silo without the version number."
+      "Number badges now show right away, also on tabs you have not opened yet: downloads in the queue, messages from the server, requests and issues in Seerr and missing subtitles in Bazarr.",
+      "Messages from a server have an orange badge, or a red one if there is an error.",
+      "NZBGet and SABnzbd show all warnings instead of only the latest, with the number. NZBGet also has a log and a button to clear it.",
+      "Seerr: open a request straight in Radarr or Sonarr if the title is already there. When you delete a request you can tick a box to remove the movie or series there too, with or without the files.",
+      "The eye on what you have watched is now black on a green background."
     ],
     "nl": [
-      "Zie op de tabs Films en Series wat je al hebt gezien. Een groen oog is helemaal gezien, een grijs oog met een aantal is een serie waar je mee bezig bent.",
-      "Verberg wat je al hebt gezien met de nieuwe knop boven de lijsten.",
-      "Kies daarvoor bij elke mediaspeler van welke gebruiker of welk profiel de bekeken-status komt: Instellingen > Diensten en indexers > Mediaspelers. Gebruik je er meer, dan tellen ze samen.",
-      "De key van Silo heeft hiervoor ook het recht catalog:read nodig.",
-      "Kijkt nu laat bij Silo de naam van het apparaat zonder versienummer zien."
+      "Bolletjes met aantallen staan er nu meteen, ook bij tabs die je nog niet hebt geopend: downloads in de wachtrij, meldingen van de server, verzoeken en problemen in Seerr en ontbrekende ondertitels in Bazarr.",
+      "Meldingen van een server hebben een oranje bolletje, met een fout erbij is het rood.",
+      "NZBGet en SABnzbd tonen alle waarschuwingen in plaats van alleen de laatste, met het aantal erbij. NZBGet heeft ook een logboek en een knop om het te wissen.",
+      "Seerr: open een verzoek meteen in Radarr of Sonarr als de titel daar al staat. Bij het verwijderen van een verzoek kun je aanvinken dat de film of serie daar ook weg moet, met of zonder de bestanden.",
+      "Het oog bij wat je hebt gezien is nu zwart op een groene achtergrond."
     ]
   }
 }
