@@ -1,22 +1,20 @@
 {
-  "version": "1.42.1",
+  "version": "1.43.0",
   "date": "2027-01-02",
-  "size": 407664,
-  "sha256": "35ae783e8137281bddd150270c36cac3ae3b1a0c5ecf4d2892d99f1dd5312e41",
+  "size": 411904,
+  "sha256": "1b3c2fbab14b704a39029de455be5a9ca97084f8f31798d99dbba1fe390ea1ff",
   "notes": {
     "en": [
-      "Lidarr and Chaptarr can now be sorted by everything their web version offers, such as profile, next album or book, number and progress.",
-      "Reverse the order in any library by choosing the same sort again. An arrow shows the direction.",
-      "Your own filters from Chaptarr are now in the app too.",
-      "Seerr: filters Approved, Completed, Unavailable and Deleted for requests. Sort requests and issues by newest or last modified.",
-      "Choose which tab each service opens with: Settings > Menu and start screen."
+      "Custom headers per service, indexer, media player and server. This way Couplarr also works when there is another sign-in in front.",
+      "For Authelia, enter your username and password; for Cloudflare Access, the Client ID and Client Secret. Enter any other header yourself.",
+      "Copy headers from another service with one tap. They are also sent for posters and notifications.",
+      "If a service redirects you to a sign-in page, the message now tells you what to do."
     ],
     "nl": [
-      "Lidarr en Chaptarr sorteren nu op alles wat hun webversie ook kan, zoals profiel, volgend album of boek, aantal en voortgang.",
-      "In elke bibliotheek draai je de volgorde om door dezelfde sortering nog een keer te kiezen. Een pijltje laat de richting zien.",
-      "Je eigen filters uit Chaptarr staan nu ook in de app.",
-      "Seerr: filters Goedgekeurd, Voltooid, Niet beschikbaar en Verwijderd bij de verzoeken. Verzoeken en problemen sorteer je op nieuwste of op laatst gewijzigd.",
-      "Kies per dienst met welke tab hij opent: Instellingen > Menu en startscherm."
+      "Eigen headers per dienst, indexer, mediaspeler en server. Zo werkt Couplarr ook als er nog een inlog voor staat.",
+      "Voor Authelia vul je je gebruikersnaam en wachtwoord in, voor Cloudflare Access de Client ID en het Client Secret. Andere headers vul je zelf in.",
+      "Headers neem je met één tik over van een andere dienst. Ze gaan ook mee bij posters en meldingen.",
+      "Stuurt een dienst je door naar een inlogpagina, dan zegt de melding nu wat je kunt doen."
     ]
   }
 }

@@ -18,6 +18,7 @@ An Android app to manage your media server from your phone. Couplarr talks direc
 - **Subtitles:** Bazarr
 - **Media players:** Plex, Emby, Jellyfin and Silo, to see who is watching what right now, what you have already watched and what was recently added
 - **Watch activity:** Tracearr and Tautulli, with who is watching, history, statistics and watch time per user
+- **Behind a sign-in:** custom headers per service, with ready-made fields for Authelia and Cloudflare Access
 - **Requests:** Seerr, Overseerr and Jellyseerr
 - **Search:** Newznab, Prowlarr, NZBHydra2, Jackett and Spotweb, all at once
 - **Dashboard:** discover movies and series, music and books tabs, a calendar, what's coming up and the state of your servers
@@ -83,6 +84,13 @@ Every [release](https://github.com/Mickroz/Couplarr/releases) has these files:
 
 - Using a URL base? Add it to the address: `http://server:8989/sonarr`.
 - You can enter a second address for when you're away from home. The app picks the one that works. A VPN such as Tailscale is safer than opening a port.
+
+### Behind Authelia or Cloudflare Access
+
+Open the service in Couplarr, choose **Add header** and pick Authelia, Cloudflare or your own header. You can copy the headers to your other services with one tap.
+
+- **Authelia:** the rule for the service must be `one_factor`, because a login in a header can't do a second factor. Services that already use the `Authorization` header themselves (NZBGet, Transmission, uTorrent, rTorrent, Tracearr, Jellyfin and Silo) send the login as `Proxy-Authorization`. For those, replace `HeaderAuthorization` with `HeaderProxyAuthorization` under `authn_strategies` in Authelia, or with `HeaderAuthRequestProxyAuthorization` for nginx.
+- **Cloudflare Access:** create a service token and add a policy with the action **Service Auth** to the application.
 
 ## Server agent (optional)
 

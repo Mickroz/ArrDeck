@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.43.0 (2027-01-02)
+
+- Custom headers per service, indexer, media player and server. This way Couplarr also works when there is another sign-in in front.
+- For Authelia, enter your username and password; for Cloudflare Access, the Client ID and Client Secret. Enter any other header yourself.
+- Copy headers from another service with one tap. They are also sent for posters and notifications.
+- If a service redirects you to a sign-in page, the message now tells you what to do.
+
 ## 1.42.1 (2027-01-02)
 
 - Lidarr and Chaptarr can now be sorted by everything their web version offers, such as profile, next album or book, number and progress.
