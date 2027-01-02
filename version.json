@@ -1,16 +1,18 @@
 {
-  "version": "1.39.1",
+  "version": "1.40.0",
   "date": "2027-01-02",
-  "size": 378564,
-  "sha256": "d81b7d19b39c8aa08580d2be80812fc5556be1b7e504526bcb7562b79b66b9f0",
+  "size": 382732,
+  "sha256": "89429ce9ab69a7738c58a173e5eac720ce8b01f3344aaaf409da8aa33a88d832",
   "notes": {
     "en": [
-      "Silo: if you watch with an account other than the administrator, you can now enter a second key. It lets you choose the profiles of that account for the eye on what you have watched.",
-      "If you only have a key from a regular account, enter only that second one. You then see what you have watched, but not who is watching."
+      "Connect Plex as a media player: who is watching, and the eye on what you have watched. It also works without a Plex account, if your home network is allowed in Plex.",
+      "Media players now show their own logo. Couplarr gets it from your server by itself.",
+      "Each media server has its own page with the version, who is watching, what was recently added and how much is on it. Tap a server at the bottom of the Watching tab."
     ],
     "nl": [
-      "Silo: kijk je met een ander account dan de beheerder, dan kun je nu een tweede key invullen. Daarmee kies je de profielen van dat account voor het oog bij wat je hebt gezien.",
-      "Heb je alleen een key van een gewoon account, vul dan alleen die tweede in. Je ziet dan wat je hebt gezien, maar niet wie er kijkt."
+      "Koppel Plex als mediaspeler: wie er kijkt, en het oog bij wat je hebt gezien. Het werkt ook zonder Plex-account, als je thuisnetwerk in Plex is toegestaan.",
+      "Mediaspelers tonen nu hun eigen logo. Couplarr haalt het vanzelf op bij je server.",
+      "Elke mediaserver heeft een eigen pagina met de versie, wie er kijkt, wat er net is toegevoegd en hoeveel erop staat. Tik op een server onderaan de tab Kijkt nu."
     ]
   }
 }

@@ -15,7 +15,7 @@ An Android app to manage your media server from your phone. Couplarr talks direc
 - **Usenet:** SABnzbd and NZBGet
 - **Torrents:** Transmission, qBittorrent, Deluge, uTorrent and rTorrent/ruTorrent
 - **Subtitles:** Bazarr
-- **Media players:** Emby, Jellyfin and Silo, to see who is watching what right now and what you have already watched
+- **Media players:** Plex, Emby, Jellyfin and Silo, to see who is watching what right now, what you have already watched and what was recently added
 - **Watch activity:** Tracearr, with who is watching, history, statistics and watch time per user
 - **Requests:** Seerr, Overseerr and Jellyseerr
 - **Search:** Newznab, Prowlarr, NZBHydra2, Jackett and Spotweb, all at once
@@ -73,6 +73,7 @@ Every [release](https://github.com/Mickroz/Couplarr/releases) has these files:
 | Seerr, Overseerr, Jellyseerr | `http://server:5055` | Settings > General |
 | NZBHydra2 | `http://server:5076` | Config > Main |
 | Tracearr | `http://server:3000` | Settings > API > Generate Key (starts with `trr_pub_`) |
+| Plex | `http://server:32400` | X-Plex-Token of the owner, or empty if your network is allowed without auth in Plex |
 | Emby | `http://server:8096` | API key from the advanced settings of the web version |
 | Jellyfin | `http://server:8096` | API key from the dashboard of the web version |
 | Silo | `http://server:8090` | API key of an administrator with the scopes `admin:monitor:read` and `catalog:read`. If you watch with another account, add a second key from that account with `catalog:read` |
