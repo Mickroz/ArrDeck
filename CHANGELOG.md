@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.45.1 (2027-01-02)
+
+- Headings in the library, such as December 2026 when you sort by date. Also for year, network, genre, score and profile. Tap a heading to fold that group.
+- Month headings for everything coming up and recently downloaded.
+- New ways to sort in Sonarr: next episode, network, score, profile and genre. In Radarr: downloaded on, cinema, digital, score, popularity, profile and genre.
+- Turn headings off at the bottom of the Sort menu.
+
 ## 1.45.0 (2027-01-02)
 
 - Notifications from Chaptarr: book downloaded, failed or found.

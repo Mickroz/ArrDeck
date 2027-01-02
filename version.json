@@ -1,22 +1,20 @@
 {
-  "version": "1.45.0",
+  "version": "1.45.1",
   "date": "2027-01-02",
-  "size": 428357,
-  "sha256": "77d7d9ad63e12f4da7218874cb44098a1e18990869298118be7c1f2495de77b4",
+  "size": 428429,
+  "sha256": "adc4bb5f8bc397895e761c622d13a43cdf8a9b6625f56f0d660ab7477078ce5f",
   "notes": {
     "en": [
-      "Notifications from Chaptarr: book downloaded, failed or found.",
-      "Notifications when a download is finished or has failed, from SABnzbd, NZBGet and all torrent clients. Turn them on per client in Settings > Notifications.",
-      "By default, a download client only reports what you added yourself, so you get nothing twice with Sonarr or Radarr.",
-      "Manual import for Chaptarr, from a folder or from a download that got stuck.",
-      "Scan libraries from the page of a media server: Plex, Emby, Jellyfin and Silo."
+      "Headings in the library, such as December 2026 when you sort by date. Also for year, network, genre, score and profile. Tap a heading to fold that group.",
+      "Month headings for everything coming up and recently downloaded.",
+      "New ways to sort in Sonarr: next episode, network, score, profile and genre. In Radarr: downloaded on, cinema, digital, score, popularity, profile and genre.",
+      "Turn headings off at the bottom of the Sort menu."
     ],
     "nl": [
-      "Meldingen van Chaptarr: boek gedownload, mislukt of gevonden.",
-      "Meldingen als een download klaar of mislukt is, van SABnzbd, NZBGet en alle torrentprogramma’s. Zet ze per programma aan bij Instellingen > Meldingen.",
-      "Standaard meldt een downloadprogramma alleen wat je zelf hebt toegevoegd, zodat je niets dubbel krijgt met Sonarr of Radarr.",
-      "Handmatig importeren voor Chaptarr, uit een map of van een download die is blijven hangen.",
-      "Bibliotheken scannen op de pagina van een mediaserver: Plex, Emby, Jellyfin en Silo."
+      "Kopjes in de bibliotheek, zoals December 2026 als je op datum sorteert. Ook bij jaar, zender, genre, score en profiel. Tik op een kopje om die groep in te klappen.",
+      "Maandkopjes bij alles wat eraan komt en wat net is gedownload.",
+      "Nieuw om op te sorteren bij Sonarr: volgende aflevering, zender, score, profiel en genre. Bij Radarr: gedownload op, bioscoop, digitaal, score, populariteit, profiel en genre.",
+      "Kopjes zet je uit onderaan het menu Sorteren."
     ]
   }
 }
