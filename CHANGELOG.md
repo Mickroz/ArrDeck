@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.42.1 (2027-01-02)
+
+- Lidarr and Chaptarr can now be sorted by everything their web version offers, such as profile, next album or book, number and progress.
+- Reverse the order in any library by choosing the same sort again. An arrow shows the direction.
+- Your own filters from Chaptarr are now in the app too.
+- Seerr: filters Approved, Completed, Unavailable and Deleted for requests. Sort requests and issues by newest or last modified.
+- Choose which tab each service opens with: Settings > Menu and start screen.
+
 ## 1.42.0.1 (2027-01-02)
 
 - Plex now has its own gold logo. Couplarr gets it from the main address of your server.
