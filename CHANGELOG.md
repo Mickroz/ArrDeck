@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.42.0.1 (2027-01-02)
+
+- Plex now has its own gold logo. Couplarr gets it from the main address of your server.
+
 ## 1.42.0 (2027-01-02)
 
 - Chaptarr is here, for your e-books and audiobooks. Connect it under Settings > Services and indexers > Add service.
