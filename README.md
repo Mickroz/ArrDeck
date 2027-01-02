@@ -12,6 +12,7 @@ An Android app to manage your media server from your phone. Couplarr talks direc
 
 - **Series and movies:** Sonarr and Radarr, with library, queue, history, manual import and your own filters
 - **Music:** Lidarr, with artists, albums, queue, history and manual import
+- **Books:** Chaptarr, for e-books and audiobooks, with authors, queue, history and missing books
 - **Usenet:** SABnzbd and NZBGet
 - **Torrents:** Transmission, qBittorrent, Deluge, uTorrent and rTorrent/ruTorrent
 - **Subtitles:** Bazarr
@@ -19,7 +20,7 @@ An Android app to manage your media server from your phone. Couplarr talks direc
 - **Watch activity:** Tracearr and Tautulli, with who is watching, history, statistics and watch time per user
 - **Requests:** Seerr, Overseerr and Jellyseerr
 - **Search:** Newznab, Prowlarr, NZBHydra2, Jackett and Spotweb, all at once
-- **Dashboard:** discover movies and series, a music tab, a calendar, what's coming up and the state of your servers
+- **Dashboard:** discover movies and series, music and books tabs, a calendar, what's coming up and the state of your servers
 - **Notifications** from Sonarr, Radarr, Lidarr and Seerr, and for new versions of Couplarr, even when the app is closed
 - English and Dutch
 
@@ -62,6 +63,7 @@ Every [release](https://github.com/Mickroz/Couplarr/releases) has these files:
 | Sonarr | `http://server:8989` | Settings > General |
 | Radarr | `http://server:7878` | Settings > General |
 | Lidarr | `http://server:8686` | Settings > General |
+| Chaptarr | `http://server:8789` | Settings > General |
 | SABnzbd | `http://server:8080` | Config > General (the full API key, not the NZB key) |
 | NZBGet | `http://server:6789` | Settings > Security (ControlUsername and ControlPassword) |
 | Transmission | `http://server:9091` | Your login, if you use one |
@@ -125,6 +127,7 @@ You can open Couplarr from any other app:
 | `couplarr://radarr?tmdbId=603` | A movie (`movieId`, Radarr's own number, also works) |
 | `couplarr://sonarr?tvdbId=81189` | A series (`seriesId`, Sonarr's own number, also works) |
 | `couplarr://lidarr?artistId=2` | An artist (`albumId` for an album), with Lidarr's own number |
+| `couplarr://chaptarr?authorId=2` | An author (`bookId` for a book), with Chaptarr's own number |
 | `couplarr://seerr?requestId=12` | A request (`issueId` for an issue) |
 | `couplarr://sonarr/queue` | A tab: `library`, `queue`, `history` or `server` |
 | `couplarr://torrents`, `couplarr://usenet`, `couplarr://search` | Whichever program you use for that |

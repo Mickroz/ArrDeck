@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.42.0 (2027-01-02)
+
+- Chaptarr is here, for your e-books and audiobooks. Connect it under Settings > Services and indexers > Add service.
+- Browse your authors and books, choose what to monitor per format, search what is missing or pick a release yourself. Add authors and single books with the plus button.
+- Queue, history, missing books and server status, just like Sonarr and Radarr. New books are also in the calendar.
+- New Books tab for the dashboard with what is coming up, what is downloading and what just came in.
+- The Plex logo is now gold instead of white.
+
 ## 1.41.0 (2027-01-02)
 
 - Connect Tautulli to see what gets watched on your Plex server: Settings > Services and indexers > Add service.

@@ -1,18 +1,22 @@
 {
-  "version": "1.41.0",
+  "version": "1.42.0",
   "date": "2027-01-02",
-  "size": 386900,
-  "sha256": "f7da72cfc2c77dded103acb505c7193424c123221829f237d587022c59c03361",
+  "size": 403499,
+  "sha256": "1befd86e96356c6952f610cf60e97d639ee52fc37347d824de6bb64690283ca8",
   "notes": {
     "en": [
-      "Connect Tautulli to see what gets watched on your Plex server: Settings > Services and indexers > Add service.",
-      "You get the same tabs as with Tracearr: Watching, History, Statistics and Users.",
-      "If you have Tautulli connected but no media player, the Watching tab and the Active streams card work too."
+      "Chaptarr is here, for your e-books and audiobooks. Connect it under Settings > Services and indexers > Add service.",
+      "Browse your authors and books, choose what to monitor per format, search what is missing or pick a release yourself. Add authors and single books with the plus button.",
+      "Queue, history, missing books and server status, just like Sonarr and Radarr. New books are also in the calendar.",
+      "New Books tab for the dashboard with what is coming up, what is downloading and what just came in.",
+      "The Plex logo is now gold instead of white."
     ],
     "nl": [
-      "Koppel Tautulli voor het kijkgedrag op je Plex-server: Instellingen > Diensten en indexers > Dienst toevoegen.",
-      "Je krijgt dezelfde tabs als bij Tracearr: Kijkt nu, Geschiedenis, Statistieken en Gebruikers.",
-      "Heb je geen mediaspeler gekoppeld maar wel Tautulli, dan werken de tab Kijkt nu en de kaart Actieve streams ook."
+      "Chaptarr is er, voor je e-books en luisterboeken. Koppel het bij Instellingen > Diensten en indexers > Dienst toevoegen.",
+      "Bekijk je schrijvers en boeken, kies per soort wat je volgt, zoek wat ontbreekt of kies zelf een release. Voeg schrijvers en losse boeken toe met de plusknop.",
+      "Wachtrij, geschiedenis, ontbrekende boeken en serverstatus, net als bij Sonarr en Radarr. Nieuwe boeken staan ook in de kalender.",
+      "Nieuwe dashboardtab Boeken met wat eraan komt, wat er wordt gedownload en wat net binnen is.",
+      "Het logo van Plex is nu goud in plaats van wit."
     ]
   }
 }
