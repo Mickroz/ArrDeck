@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.38.1 (2027-01-02)
+
+- Number badges now show right away, also on tabs you have not opened yet: downloads in the queue, messages from the server, requests and issues in Seerr and missing subtitles in Bazarr.
+- Messages from a server have an orange badge, or a red one if there is an error.
+- NZBGet and SABnzbd show all warnings instead of only the latest, with the number. NZBGet also has a log and a button to clear it.
+- Seerr: open a request straight in Radarr or Sonarr if the title is already there. When you delete a request you can tick a box to remove the movie or series there too, with or without the files.
+- The eye on what you have watched is now black on a green background.
+
 ## 1.38.0 (2027-01-01)
 
 - See what you have already watched on the Movies and Series tabs. A green eye means completely watched, a grey eye with a number is a series you are working on.
