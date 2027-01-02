@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.41.0 (2027-01-02)
+
+- Connect Tautulli to see what gets watched on your Plex server: Settings > Services and indexers > Add service.
+- You get the same tabs as with Tracearr: Watching, History, Statistics and Users.
+- If you have Tautulli connected but no media player, the Watching tab and the Active streams card work too.
+
 ## 1.40.0 (2027-01-02)
 
 - Connect Plex as a media player: who is watching, and the eye on what you have watched. It also works without a Plex account, if your home network is allowed in Plex.
