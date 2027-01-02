@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.40.0 (2027-01-02)
+
+- Connect Plex as a media player: who is watching, and the eye on what you have watched. It also works without a Plex account, if your home network is allowed in Plex.
+- Media players now show their own logo. Couplarr gets it from your server by itself.
+- Each media server has its own page with the version, who is watching, what was recently added and how much is on it. Tap a server at the bottom of the Watching tab.
+
 ## 1.39.1 (2027-01-02)
 
 - Silo: if you watch with an account other than the administrator, you can now enter a second key. It lets you choose the profiles of that account for the eye on what you have watched.
