@@ -1,18 +1,18 @@
 {
-  "version": "1.40.0",
+  "version": "1.41.0",
   "date": "2027-01-02",
-  "size": 382732,
-  "sha256": "89429ce9ab69a7738c58a173e5eac720ce8b01f3344aaaf409da8aa33a88d832",
+  "size": 386900,
+  "sha256": "f7da72cfc2c77dded103acb505c7193424c123221829f237d587022c59c03361",
   "notes": {
     "en": [
-      "Connect Plex as a media player: who is watching, and the eye on what you have watched. It also works without a Plex account, if your home network is allowed in Plex.",
-      "Media players now show their own logo. Couplarr gets it from your server by itself.",
-      "Each media server has its own page with the version, who is watching, what was recently added and how much is on it. Tap a server at the bottom of the Watching tab."
+      "Connect Tautulli to see what gets watched on your Plex server: Settings > Services and indexers > Add service.",
+      "You get the same tabs as with Tracearr: Watching, History, Statistics and Users.",
+      "If you have Tautulli connected but no media player, the Watching tab and the Active streams card work too."
     ],
     "nl": [
-      "Koppel Plex als mediaspeler: wie er kijkt, en het oog bij wat je hebt gezien. Het werkt ook zonder Plex-account, als je thuisnetwerk in Plex is toegestaan.",
-      "Mediaspelers tonen nu hun eigen logo. Couplarr haalt het vanzelf op bij je server.",
-      "Elke mediaserver heeft een eigen pagina met de versie, wie er kijkt, wat er net is toegevoegd en hoeveel erop staat. Tik op een server onderaan de tab Kijkt nu."
+      "Koppel Tautulli voor het kijkgedrag op je Plex-server: Instellingen > Diensten en indexers > Dienst toevoegen.",
+      "Je krijgt dezelfde tabs als bij Tracearr: Kijkt nu, Geschiedenis, Statistieken en Gebruikers.",
+      "Heb je geen mediaspeler gekoppeld maar wel Tautulli, dan werken de tab Kijkt nu en de kaart Actieve streams ook."
     ]
   }
 }
