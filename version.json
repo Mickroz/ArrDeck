@@ -1,14 +1,22 @@
 {
-  "version": "1.42.0.1",
+  "version": "1.42.1",
   "date": "2027-01-02",
-  "size": 403499,
-  "sha256": "fd706205865e0b05975de1d7a3767e5fd3baf60829a0f8d906ab2638c8442c66",
+  "size": 407664,
+  "sha256": "35ae783e8137281bddd150270c36cac3ae3b1a0c5ecf4d2892d99f1dd5312e41",
   "notes": {
     "en": [
-      "Plex now has its own gold logo. Couplarr gets it from the main address of your server."
+      "Lidarr and Chaptarr can now be sorted by everything their web version offers, such as profile, next album or book, number and progress.",
+      "Reverse the order in any library by choosing the same sort again. An arrow shows the direction.",
+      "Your own filters from Chaptarr are now in the app too.",
+      "Seerr: filters Approved, Completed, Unavailable and Deleted for requests. Sort requests and issues by newest or last modified.",
+      "Choose which tab each service opens with: Settings > Menu and start screen."
     ],
     "nl": [
-      "Plex heeft nu zijn eigen gouden logo. Couplarr haalt het op bij het hoofdadres van je server."
+      "Lidarr en Chaptarr sorteren nu op alles wat hun webversie ook kan, zoals profiel, volgend album of boek, aantal en voortgang.",
+      "In elke bibliotheek draai je de volgorde om door dezelfde sortering nog een keer te kiezen. Een pijltje laat de richting zien.",
+      "Je eigen filters uit Chaptarr staan nu ook in de app.",
+      "Seerr: filters Goedgekeurd, Voltooid, Niet beschikbaar en Verwijderd bij de verzoeken. Verzoeken en problemen sorteer je op nieuwste of op laatst gewijzigd.",
+      "Kies per dienst met welke tab hij opent: Instellingen > Menu en startscherm."
     ]
   }
 }
