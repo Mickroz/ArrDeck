@@ -1,22 +1,14 @@
 {
-  "version": "1.42.0",
+  "version": "1.42.0.1",
   "date": "2027-01-02",
   "size": 403499,
-  "sha256": "1befd86e96356c6952f610cf60e97d639ee52fc37347d824de6bb64690283ca8",
+  "sha256": "fd706205865e0b05975de1d7a3767e5fd3baf60829a0f8d906ab2638c8442c66",
   "notes": {
     "en": [
-      "Chaptarr is here, for your e-books and audiobooks. Connect it under Settings > Services and indexers > Add service.",
-      "Browse your authors and books, choose what to monitor per format, search what is missing or pick a release yourself. Add authors and single books with the plus button.",
-      "Queue, history, missing books and server status, just like Sonarr and Radarr. New books are also in the calendar.",
-      "New Books tab for the dashboard with what is coming up, what is downloading and what just came in.",
-      "The Plex logo is now gold instead of white."
+      "Plex now has its own gold logo. Couplarr gets it from the main address of your server."
     ],
     "nl": [
-      "Chaptarr is er, voor je e-books en luisterboeken. Koppel het bij Instellingen > Diensten en indexers > Dienst toevoegen.",
-      "Bekijk je schrijvers en boeken, kies per soort wat je volgt, zoek wat ontbreekt of kies zelf een release. Voeg schrijvers en losse boeken toe met de plusknop.",
-      "Wachtrij, geschiedenis, ontbrekende boeken en serverstatus, net als bij Sonarr en Radarr. Nieuwe boeken staan ook in de kalender.",
-      "Nieuwe dashboardtab Boeken met wat eraan komt, wat er wordt gedownload en wat net binnen is.",
-      "Het logo van Plex is nu goud in plaats van wit."
+      "Plex heeft nu zijn eigen gouden logo. Couplarr haalt het op bij het hoofdadres van je server."
     ]
   }
 }
