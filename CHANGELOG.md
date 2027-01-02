@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.39.0 (2027-01-02)
+
+- Connect Tracearr for a page of its own about what gets watched: Settings > Services and indexers > Add service.
+- Watching: who is watching on all your servers, and whether Tracearr can reach those servers.
+- History: what was watched, by whom, when and how far. Filter by movies, series, music or a single viewer, and open a title directly in Radarr or Sonarr.
+- Statistics over 7 days, 30 days or a year: per day, weekday and hour, the most watched movies and series, devices and how it was played.
+- Users: watch time per person, with the genres they watch most.
+- If you have Tracearr connected but no media player, the Watching tab and the Active streams card work too.
+
 ## 1.38.1 (2027-01-02)
 
 - Number badges now show right away, also on tabs you have not opened yet: downloads in the queue, messages from the server, requests and issues in Seerr and missing subtitles in Bazarr.
