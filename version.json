@@ -1,24 +1,16 @@
 {
-  "version": "1.39.0",
+  "version": "1.39.1",
   "date": "2027-01-02",
   "size": 378564,
-  "sha256": "57557e0d310934c1f26d4371a51ef46632d746f56e1e23c3f5a9028c39f70b63",
+  "sha256": "d81b7d19b39c8aa08580d2be80812fc5556be1b7e504526bcb7562b79b66b9f0",
   "notes": {
     "en": [
-      "Connect Tracearr for a page of its own about what gets watched: Settings > Services and indexers > Add service.",
-      "Watching: who is watching on all your servers, and whether Tracearr can reach those servers.",
-      "History: what was watched, by whom, when and how far. Filter by movies, series, music or a single viewer, and open a title directly in Radarr or Sonarr.",
-      "Statistics over 7 days, 30 days or a year: per day, weekday and hour, the most watched movies and series, devices and how it was played.",
-      "Users: watch time per person, with the genres they watch most.",
-      "If you have Tracearr connected but no media player, the Watching tab and the Active streams card work too."
+      "Silo: if you watch with an account other than the administrator, you can now enter a second key. It lets you choose the profiles of that account for the eye on what you have watched.",
+      "If you only have a key from a regular account, enter only that second one. You then see what you have watched, but not who is watching."
     ],
     "nl": [
-      "Koppel Tracearr voor een eigen pagina met kijkgedrag: Instellingen > Diensten en indexers > Dienst toevoegen.",
-      "Kijkt nu: wie er kijkt op al je servers, en of Tracearr die servers kan bereiken.",
-      "Geschiedenis: wat er is gekeken, door wie, wanneer en hoe ver. Filter op films, series, muziek of één kijker, en open een titel meteen in Radarr of Sonarr.",
-      "Statistieken over 7 dagen, 30 dagen of een jaar: per dag, weekdag en uur, de meest gekeken films en series, apparaten en hoe er werd afgespeeld.",
-      "Gebruikers: kijktijd per persoon, met de genres die iemand het meest kijkt.",
-      "Heb je geen mediaspeler gekoppeld maar wel Tracearr, dan werken de tab Kijkt nu en de kaart Actieve streams ook."
+      "Silo: kijk je met een ander account dan de beheerder, dan kun je nu een tweede key invullen. Daarmee kies je de profielen van dat account voor het oog bij wat je hebt gezien.",
+      "Heb je alleen een key van een gewoon account, vul dan alleen die tweede in. Je ziet dan wat je hebt gezien, maar niet wie er kijkt."
     ]
   }
 }

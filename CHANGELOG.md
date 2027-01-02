@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.39.1 (2027-01-02)
+
+- Silo: if you watch with an account other than the administrator, you can now enter a second key. It lets you choose the profiles of that account for the eye on what you have watched.
+- If you only have a key from a regular account, enter only that second one. You then see what you have watched, but not who is watching.
+
 ## 1.39.0 (2027-01-02)
 
 - Connect Tracearr for a page of its own about what gets watched: Settings > Services and indexers > Add service.
